@@ -296310,11 +296310,24 @@
  },
  "광명신촌휴먼시아1단지@37.4497,126.8921": {
   "val": {
-   "amountText": "9.3억",
-   "pyeong": 26,
-   "date": "2026.10.12"
+   "amountText": "10.2억",
+   "pyeong": 35,
+   "date": "2026.11.30"
   },
   "deals": [
+   {
+    "apt": "광명신촌휴먼시아1단지",
+    "manwon": 102500,
+    "text": "10.2억",
+    "pyeong": 35,
+    "amountManwon": 102500,
+    "roadNm": "신촌로",
+    "roadBon": "49",
+    "jibun": "1363",
+    "date": "2026.11.30",
+    "dateNum": 20261130,
+    "amountText": "10.2억"
+   },
    {
     "apt": "광명신촌휴먼시아1단지",
     "manwon": 93000,
@@ -296327,45 +296340,6 @@
     "date": "2026.10.12",
     "dateNum": 20261012,
     "amountText": "9.3억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
-    "manwon": 102500,
-    "text": "10.2억",
-    "pyeong": 35,
-    "amountManwon": 102500,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2026.09.16",
-    "dateNum": 20260916,
-    "amountText": "10.2억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
-    "manwon": 94700,
-    "text": "9.5억",
-    "pyeong": 26,
-    "amountManwon": 94700,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2026.09.12",
-    "dateNum": 20260912,
-    "amountText": "9.5억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
-    "manwon": 92500,
-    "text": "9.2억",
-    "pyeong": 26,
-    "amountManwon": 92500,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2026.09.11",
-    "dateNum": 20260911,
-    "amountText": "9.2억"
    },
    {
     "apt": "광명신촌휴먼시아1단지",
@@ -296512,16 +296486,42 @@
    },
    {
     "apt": "광명신촌휴먼시아1단지",
-    "manwon": 82800,
-    "text": "8.3억",
+    "manwon": 82500,
+    "text": "8.2억",
     "pyeong": 26,
-    "amountManwon": 82800,
+    "amountManwon": 82500,
     "roadNm": "신촌로",
     "roadBon": "49",
     "jibun": "1363",
-    "date": "2026.05.29",
-    "dateNum": 20260529,
-    "amountText": "8.3억"
+    "date": "2026.04.27",
+    "dateNum": 20260427,
+    "amountText": "8.2억"
+   },
+   {
+    "apt": "광명신촌휴먼시아1단지",
+    "manwon": 84500,
+    "text": "8.4억",
+    "pyeong": 26,
+    "amountManwon": 84500,
+    "roadNm": "신촌로",
+    "roadBon": "49",
+    "jibun": "1363",
+    "date": "2026.04.24",
+    "dateNum": 20260424,
+    "amountText": "8.4억"
+   },
+   {
+    "apt": "광명신촌휴먼시아1단지",
+    "manwon": 92000,
+    "text": "9.2억",
+    "pyeong": 35,
+    "amountManwon": 92000,
+    "roadNm": "신촌로",
+    "roadBon": "49",
+    "jibun": "1363",
+    "date": "2026.04.20",
+    "dateNum": 20260420,
+    "amountText": "9.2억"
    },
    {
     "apt": "광명신촌휴먼시아1단지",
@@ -297084,19 +297084,6 @@
    },
    {
     "apt": "광명신촌휴먼시아1단지",
-    "manwon": 79000,
-    "text": "7.9억",
-    "pyeong": 26,
-    "amountManwon": 79000,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2023.06.06",
-    "dateNum": 20230606,
-    "amountText": "7.9억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
     "manwon": 77000,
     "text": "7.7억",
     "pyeong": 26,
@@ -297224,43 +297211,30 @@
     "date": "2022.01.24",
     "dateNum": 20220124,
     "amountText": "8.9억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
-    "manwon": 85000,
-    "text": "8.5억",
-    "pyeong": 26,
-    "amountManwon": 85000,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2021.12.03",
-    "dateNum": 20211203,
-    "amountText": "8.5억"
-   },
-   {
-    "apt": "광명신촌휴먼시아1단지",
-    "manwon": 79900,
-    "text": "8.0억",
-    "pyeong": 18,
-    "amountManwon": 79900,
-    "roadNm": "신촌로",
-    "roadBon": "49",
-    "jibun": "1363",
-    "date": "2021.12.03",
-    "dateNum": 20211203,
-    "amountText": "8.0억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "휴먼시아7단지@37.4445,126.8918": {
   "val": {
-   "amountText": "9.6억",
-   "pyeong": 31,
-   "date": "2026.11.11"
+   "amountText": "10.8억",
+   "pyeong": 41,
+   "date": "2026.12.04"
   },
   "deals": [
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 108500,
+    "text": "10.8억",
+    "pyeong": 41,
+    "amountManwon": 108500,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2026.12.04",
+    "dateNum": 20261204,
+    "amountText": "10.8억"
+   },
    {
     "apt": "광명소하휴먼시아7단지",
     "manwon": 96500,
@@ -297273,58 +297247,6 @@
     "date": "2026.11.11",
     "dateNum": 20261111,
     "amountText": "9.6억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
-    "manwon": 115000,
-    "text": "11.5억",
-    "pyeong": 41,
-    "amountManwon": 115000,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2026.09.08",
-    "dateNum": 20260908,
-    "amountText": "11.5억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
-    "manwon": 94500,
-    "text": "9.4억",
-    "pyeong": 36,
-    "amountManwon": 94500,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2026.09.07",
-    "dateNum": 20260907,
-    "amountText": "9.4억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
-    "manwon": 96500,
-    "text": "9.6억",
-    "pyeong": 41,
-    "amountManwon": 96500,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2026.09.05",
-    "dateNum": 20260905,
-    "amountText": "9.6억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
-    "manwon": 92700,
-    "text": "9.3억",
-    "pyeong": 36,
-    "amountManwon": 92700,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2026.09.01",
-    "dateNum": 20260901,
-    "amountText": "9.3억"
    },
    {
     "apt": "광명소하휴먼시아7단지",
@@ -297419,55 +297341,94 @@
    },
    {
     "apt": "광명소하휴먼시아7단지",
-    "manwon": 86000,
-    "text": "8.6억",
+    "manwon": 83000,
+    "text": "8.3억",
     "pyeong": 31,
-    "amountManwon": 86000,
+    "amountManwon": 83000,
     "roadNm": "소하로",
     "roadBon": "162",
     "jibun": "1348",
-    "date": "2026.05.28",
-    "dateNum": 20260528,
-    "amountText": "8.6억"
+    "date": "2026.04.25",
+    "dateNum": 20260425,
+    "amountText": "8.3억"
    },
    {
     "apt": "광명소하휴먼시아7단지",
-    "manwon": 92500,
-    "text": "9.2억",
-    "pyeong": 36,
-    "amountManwon": 92500,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2026.05.22",
-    "dateNum": 20260522,
-    "amountText": "9.2억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
-    "manwon": 80000,
-    "text": "8.0억",
+    "manwon": 101700,
+    "text": "10.2억",
     "pyeong": 41,
-    "amountManwon": 80000,
+    "amountManwon": 101700,
     "roadNm": "소하로",
     "roadBon": "162",
     "jibun": "1348",
-    "date": "2026.05.22",
-    "dateNum": 20260522,
-    "amountText": "8.0억"
+    "date": "2026.04.17",
+    "dateNum": 20260417,
+    "amountText": "10.2억"
    },
    {
     "apt": "광명소하휴먼시아7단지",
-    "manwon": 84900,
-    "text": "8.5억",
-    "pyeong": 36,
-    "amountManwon": 84900,
+    "manwon": 82000,
+    "text": "8.2억",
+    "pyeong": 31,
+    "amountManwon": 82000,
     "roadNm": "소하로",
     "roadBon": "162",
     "jibun": "1348",
-    "date": "2026.05.20",
-    "dateNum": 20260520,
-    "amountText": "8.5억"
+    "date": "2026.04.14",
+    "dateNum": 20260414,
+    "amountText": "8.2억"
+   },
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 84500,
+    "text": "8.4억",
+    "pyeong": 31,
+    "amountManwon": 84500,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2026.04.07",
+    "dateNum": 20260407,
+    "amountText": "8.4억"
+   },
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 87500,
+    "text": "8.8억",
+    "pyeong": 36,
+    "amountManwon": 87500,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2026.04.06",
+    "dateNum": 20260406,
+    "amountText": "8.8억"
+   },
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 82000,
+    "text": "8.2억",
+    "pyeong": 31,
+    "amountManwon": 82000,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2026.02.21",
+    "dateNum": 20260221,
+    "amountText": "8.2억"
+   },
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 95000,
+    "text": "9.5억",
+    "pyeong": 36,
+    "amountManwon": 95000,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2026.02.10",
+    "dateNum": 20260210,
+    "amountText": "9.5억"
    },
    {
     "apt": "광명소하휴먼시아7단지",
@@ -298030,19 +297991,6 @@
    },
    {
     "apt": "광명소하휴먼시아7단지",
-    "manwon": 80000,
-    "text": "8.0억",
-    "pyeong": 31,
-    "amountManwon": 80000,
-    "roadNm": "소하로",
-    "roadBon": "162",
-    "jibun": "1348",
-    "date": "2023.06.19",
-    "dateNum": 20230619,
-    "amountText": "8.0억"
-   },
-   {
-    "apt": "광명소하휴먼시아7단지",
     "manwon": 82000,
     "text": "8.2억",
     "pyeong": 36,
@@ -298092,6 +298040,19 @@
     "date": "2023.05.11",
     "dateNum": 20230511,
     "amountText": "9.2억"
+   },
+   {
+    "apt": "광명소하휴먼시아7단지",
+    "manwon": 80000,
+    "text": "8.0억",
+    "pyeong": 36,
+    "amountManwon": 80000,
+    "roadNm": "소하로",
+    "roadBon": "162",
+    "jibun": "1348",
+    "date": "2023.04.20",
+    "dateNum": 20230420,
+    "amountText": "8.0억"
    },
    {
     "apt": "광명소하휴먼시아7단지",
@@ -298172,7 +298133,7 @@
     "amountText": "10.8억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "휴먼시아5단지@37.4518,126.8874": {
   "val": {
@@ -437944,23 +437905,23 @@
  },
  "초지역메이저타운푸르지오파크@37.324,126.8077": {
   "val": {
-   "amountText": "7.4억",
-   "pyeong": 22,
-   "date": "2026.10.05"
+   "amountText": "6.5억",
+   "pyeong": 18,
+   "date": "2026.11.26"
   },
   "deals": [
    {
     "apt": "초지역메이저타운푸르지오파크단지",
-    "manwon": 74500,
-    "text": "7.4억",
-    "pyeong": 22,
-    "amountManwon": 74500,
+    "manwon": 65000,
+    "text": "6.5억",
+    "pyeong": 18,
+    "amountManwon": 65000,
     "roadNm": "원초로",
     "roadBon": "90",
     "jibun": "802",
-    "date": "2026.10.05",
-    "dateNum": 20261005,
-    "amountText": "7.4억"
+    "date": "2026.11.26",
+    "dateNum": 20261126,
+    "amountText": "6.5억"
    },
    {
     "apt": "초지역메이저타운푸르지오파크단지",
@@ -438847,7 +438808,7 @@
     "amountText": "8.4억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "초지역메이저타운푸르지오에코단지@37.3238,126.8034": {
   "val": {
@@ -439823,11 +439784,24 @@
  },
  "초지역메이저타운푸르지오메트로단지@37.3221,126.8066": {
   "val": {
-   "amountText": "6.8억",
+   "amountText": "7.0억",
    "pyeong": 18,
-   "date": "2026.11.13"
+   "date": "2026.11.22"
   },
   "deals": [
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 69800,
+    "text": "7.0억",
+    "pyeong": 18,
+    "amountManwon": 69800,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.11.22",
+    "dateNum": 20261122,
+    "amountText": "7.0억"
+   },
    {
     "apt": "초지역메이저타운푸르지오메트로단지",
     "manwon": 68430,
@@ -439840,97 +439814,6 @@
     "date": "2026.11.13",
     "dateNum": 20261113,
     "amountText": "6.8억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 69000,
-    "text": "6.9억",
-    "pyeong": 18,
-    "amountManwon": 69000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.28",
-    "dateNum": 20261028,
-    "amountText": "6.9억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 71800,
-    "text": "7.2억",
-    "pyeong": 18,
-    "amountManwon": 71800,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.24",
-    "dateNum": 20261024,
-    "amountText": "7.2억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 67000,
-    "text": "6.7억",
-    "pyeong": 18,
-    "amountManwon": 67000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.23",
-    "dateNum": 20261023,
-    "amountText": "6.7억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 91000,
-    "text": "9.1억",
-    "pyeong": 26,
-    "amountManwon": 91000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.23",
-    "dateNum": 20261023,
-    "amountText": "9.1억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 70000,
-    "text": "7.0억",
-    "pyeong": 18,
-    "amountManwon": 70000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.17",
-    "dateNum": 20261017,
-    "amountText": "7.0억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 68000,
-    "text": "6.8억",
-    "pyeong": 18,
-    "amountManwon": 68000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.08",
-    "dateNum": 20261008,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 59200,
-    "text": "5.9억",
-    "pyeong": 15,
-    "amountManwon": 59200,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2026.10.08",
-    "dateNum": 20261008,
-    "amountText": "5.9억"
    },
    {
     "apt": "초지역메이저타운푸르지오메트로단지",
@@ -440035,6 +439918,84 @@
     "date": "2026.07.29",
     "dateNum": 20260729,
     "amountText": "7.9억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 79000,
+    "text": "7.9억",
+    "pyeong": 22,
+    "amountManwon": 79000,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.29",
+    "dateNum": 20260729,
+    "amountText": "7.9억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 56000,
+    "text": "5.6억",
+    "pyeong": 15,
+    "amountManwon": 56000,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.26",
+    "dateNum": 20260726,
+    "amountText": "5.6억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 81000,
+    "text": "8.1억",
+    "pyeong": 22,
+    "amountManwon": 81000,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.26",
+    "dateNum": 20260726,
+    "amountText": "8.1억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 68000,
+    "text": "6.8억",
+    "pyeong": 18,
+    "amountManwon": 68000,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.17",
+    "dateNum": 20260717,
+    "amountText": "6.8억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 55000,
+    "text": "5.5억",
+    "pyeong": 15,
+    "amountManwon": 55000,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.17",
+    "dateNum": 20260717,
+    "amountText": "5.5억"
+   },
+   {
+    "apt": "초지역메이저타운푸르지오메트로단지",
+    "manwon": 69500,
+    "text": "7.0억",
+    "pyeong": 18,
+    "amountManwon": 69500,
+    "roadNm": "화랑로",
+    "roadBon": "170",
+    "jibun": "803",
+    "date": "2026.07.11",
+    "dateNum": 20260711,
+    "amountText": "7.0억"
    },
    {
     "apt": "초지역메이저타운푸르지오메트로단지",
@@ -440854,35 +440815,9 @@
     "date": "2022.01.08",
     "dateNum": 20220108,
     "amountText": "7.4억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 92000,
-    "text": "9.2억",
-    "pyeong": 22,
-    "amountManwon": 92000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2021.12.26",
-    "dateNum": 20211226,
-    "amountText": "9.2억"
-   },
-   {
-    "apt": "초지역메이저타운푸르지오메트로단지",
-    "manwon": 92000,
-    "text": "9.2억",
-    "pyeong": 22,
-    "amountManwon": 92000,
-    "roadNm": "화랑로",
-    "roadBon": "170",
-    "jibun": "803",
-    "date": "2021.12.26",
-    "dateNum": 20211226,
-    "amountText": "9.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "주공9단지@37.3356,126.8057": {
   "val": {
@@ -442973,11 +442908,50 @@
  },
  "공작한양@37.3401,126.8129": {
   "val": {
-   "amountText": "3.5억",
+   "amountText": "4.6억",
    "pyeong": 47,
-   "date": "2026.11.10"
+   "date": "2026.12.11"
   },
   "deals": [
+   {
+    "apt": "공작한양(고층)",
+    "manwon": 45500,
+    "text": "4.6억",
+    "pyeong": 47,
+    "amountManwon": 45500,
+    "roadNm": "선부로",
+    "roadBon": "166",
+    "jibun": "1085",
+    "date": "2026.12.11",
+    "dateNum": 20261211,
+    "amountText": "4.6억"
+   },
+   {
+    "apt": "공작한양(저층)",
+    "manwon": 24000,
+    "text": "2.4억",
+    "pyeong": 15,
+    "amountManwon": 24000,
+    "roadNm": "선부로",
+    "roadBon": "166",
+    "jibun": "1085",
+    "date": "2026.12.02",
+    "dateNum": 20261202,
+    "amountText": "2.4억"
+   },
+   {
+    "apt": "공작한양(고층)",
+    "manwon": 18000,
+    "text": "1.8억",
+    "pyeong": 13,
+    "amountManwon": 18000,
+    "roadNm": "선부로",
+    "roadBon": "166",
+    "jibun": "1085",
+    "date": "2026.11.27",
+    "dateNum": 20261127,
+    "amountText": "1.8억"
+   },
    {
     "apt": "공작한양(고층)",
     "manwon": 35000,
@@ -443016,45 +442990,6 @@
     "date": "2026.11.03",
     "dateNum": 20261103,
     "amountText": "1.6억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 12500,
-    "text": "1.2억",
-    "pyeong": 9,
-    "amountManwon": 12500,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2026.10.23",
-    "dateNum": 20261023,
-    "amountText": "1.2억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 17000,
-    "text": "1.7억",
-    "pyeong": 13,
-    "amountManwon": 17000,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2026.10.13",
-    "dateNum": 20261013,
-    "amountText": "1.7억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 17000,
-    "text": "1.7억",
-    "pyeong": 13,
-    "amountManwon": 17000,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2026.10.02",
-    "dateNum": 20261002,
-    "amountText": "1.7억"
    },
    {
     "apt": "공작한양(고층)",
@@ -444017,121 +443952,43 @@
     "date": "2022.06.16",
     "dateNum": 20220616,
     "amountText": "2.4억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 56900,
-    "text": "5.7억",
-    "pyeong": 47,
-    "amountManwon": 56900,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.19",
-    "dateNum": 20211219,
-    "amountText": "5.7억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 21800,
-    "text": "2.2억",
-    "pyeong": 13,
-    "amountManwon": 21800,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.14",
-    "dateNum": 20211214,
-    "amountText": "2.2억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 24000,
-    "text": "2.4억",
-    "pyeong": 13,
-    "amountManwon": 24000,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.11",
-    "dateNum": 20211211,
-    "amountText": "2.4억"
-   },
-   {
-    "apt": "공작한양(저층)",
-    "manwon": 24450,
-    "text": "2.4억",
-    "pyeong": 15,
-    "amountManwon": 24450,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.11",
-    "dateNum": 20211211,
-    "amountText": "2.4억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 24000,
-    "text": "2.4억",
-    "pyeong": 13,
-    "amountManwon": 24000,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.11",
-    "dateNum": 20211211,
-    "amountText": "2.4억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 23900,
-    "text": "2.4억",
-    "pyeong": 13,
-    "amountManwon": 23900,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.09",
-    "dateNum": 20211209,
-    "amountText": "2.4억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 42000,
-    "text": "4.2억",
-    "pyeong": 26,
-    "amountManwon": 42000,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.09",
-    "dateNum": 20211209,
-    "amountText": "4.2억"
-   },
-   {
-    "apt": "공작한양(고층)",
-    "manwon": 23800,
-    "text": "2.4억",
-    "pyeong": 13,
-    "amountManwon": 23800,
-    "roadNm": "선부로",
-    "roadBon": "166",
-    "jibun": "1085",
-    "date": "2021.12.04",
-    "dateNum": 20211204,
-    "amountText": "2.4억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "수정한양@37.3394,126.8157": {
   "val": {
-   "amountText": "2.5억",
-   "pyeong": 15,
-   "date": "2026.11.13"
+   "amountText": "4.6억",
+   "pyeong": 40,
+   "date": "2026.12.01"
   },
   "deals": [
+   {
+    "apt": "수정한양",
+    "manwon": 46000,
+    "text": "4.6억",
+    "pyeong": 40,
+    "amountManwon": 46000,
+    "roadNm": "선부광장북로",
+    "roadBon": "67",
+    "jibun": "1086",
+    "date": "2026.12.01",
+    "dateNum": 20261201,
+    "amountText": "4.6억"
+   },
+   {
+    "apt": "수정한양",
+    "manwon": 32000,
+    "text": "3.2억",
+    "pyeong": 21,
+    "amountManwon": 32000,
+    "roadNm": "선부광장북로",
+    "roadBon": "67",
+    "jibun": "1086",
+    "date": "2026.11.28",
+    "dateNum": 20261128,
+    "amountText": "3.2억"
+   },
    {
     "apt": "수정한양",
     "manwon": 25000,
@@ -444147,29 +444004,16 @@
    },
    {
     "apt": "수정한양",
-    "manwon": 24800,
+    "manwon": 25000,
     "text": "2.5억",
     "pyeong": 15,
-    "amountManwon": 24800,
+    "amountManwon": 25000,
     "roadNm": "선부광장북로",
     "roadBon": "67",
     "jibun": "1086",
-    "date": "2026.10.31",
-    "dateNum": 20261031,
+    "date": "2026.11.13",
+    "dateNum": 20261113,
     "amountText": "2.5억"
-   },
-   {
-    "apt": "수정한양",
-    "manwon": 22500,
-    "text": "2.2억",
-    "pyeong": 15,
-    "amountManwon": 22500,
-    "roadNm": "선부광장북로",
-    "roadBon": "67",
-    "jibun": "1086",
-    "date": "2026.10.29",
-    "dateNum": 20261029,
-    "amountText": "2.2억"
    },
    {
     "apt": "수정한양",
@@ -444326,19 +444170,6 @@
     "date": "2026.06.02",
     "dateNum": 20260602,
     "amountText": "3.5억"
-   },
-   {
-    "apt": "수정한양",
-    "manwon": 25000,
-    "text": "2.5억",
-    "pyeong": 15,
-    "amountManwon": 25000,
-    "roadNm": "선부광장북로",
-    "roadBon": "67",
-    "jibun": "1086",
-    "date": "2026.05.29",
-    "dateNum": 20260529,
-    "amountText": "2.5억"
    },
    {
     "apt": "수정한양",
@@ -445171,22 +445002,9 @@
     "date": "2022.05.12",
     "dateNum": 20220512,
     "amountText": "4.2억"
-   },
-   {
-    "apt": "수정한양",
-    "manwon": 29000,
-    "text": "2.9억",
-    "pyeong": 15,
-    "amountManwon": 29000,
-    "roadNm": "선부광장북로",
-    "roadBon": "67",
-    "jibun": "1086",
-    "date": "2021.12.31",
-    "dateNum": 20211231,
-    "amountText": "2.9억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "이편한세상선부역어반스퀘어@37.3336,126.8055": {
   "val": {
@@ -652526,11 +652344,50 @@
  },
  "선경2차@37.4405,127.1693": {
   "val": {
-   "amountText": "5.7억",
+   "amountText": "5.9억",
    "pyeong": 15,
-   "date": "2026.10.31"
+   "date": "2026.12.05"
   },
   "deals": [
+   {
+    "apt": "선경2차",
+    "manwon": 59000,
+    "text": "5.9억",
+    "pyeong": 15,
+    "amountManwon": 59000,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2026.12.05",
+    "dateNum": 20261205,
+    "amountText": "5.9억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 59800,
+    "text": "6.0억",
+    "pyeong": 15,
+    "amountManwon": 59800,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2026.12.01",
+    "dateNum": 20261201,
+    "amountText": "6.0억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 59500,
+    "text": "6.0억",
+    "pyeong": 15,
+    "amountManwon": 59500,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2026.12.01",
+    "dateNum": 20261201,
+    "amountText": "6.0억"
+   },
    {
     "apt": "선경2차",
     "manwon": 57000,
@@ -652569,6 +652426,19 @@
     "date": "2026.10.27",
     "dateNum": 20261027,
     "amountText": "5.4억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 59500,
+    "text": "6.0억",
+    "pyeong": 15,
+    "amountManwon": 59500,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2026.10.24",
+    "dateNum": 20261024,
+    "amountText": "6.0억"
    },
    {
     "apt": "선경2차",
@@ -652689,58 +652559,6 @@
    },
    {
     "apt": "선경2차",
-    "manwon": 60000,
-    "text": "6.0억",
-    "pyeong": 15,
-    "amountManwon": 60000,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2026.09.28",
-    "dateNum": 20260928,
-    "amountText": "6.0억"
-   },
-   {
-    "apt": "선경2차",
-    "manwon": 56500,
-    "text": "5.6억",
-    "pyeong": 15,
-    "amountManwon": 56500,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2026.09.26",
-    "dateNum": 20260926,
-    "amountText": "5.6억"
-   },
-   {
-    "apt": "선경2차",
-    "manwon": 54700,
-    "text": "5.5억",
-    "pyeong": 15,
-    "amountManwon": 54700,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2026.09.01",
-    "dateNum": 20260901,
-    "amountText": "5.5억"
-   },
-   {
-    "apt": "선경2차",
-    "manwon": 45000,
-    "text": "4.5억",
-    "pyeong": 15,
-    "amountManwon": 45000,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2026.08.31",
-    "dateNum": 20260831,
-    "amountText": "4.5억"
-   },
-   {
-    "apt": "선경2차",
     "manwon": 44000,
     "text": "4.4억",
     "pyeong": 15,
@@ -652858,32 +652676,6 @@
    },
    {
     "apt": "선경2차",
-    "manwon": 44500,
-    "text": "4.4억",
-    "pyeong": 15,
-    "amountManwon": 44500,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2025.11.21",
-    "dateNum": 20251121,
-    "amountText": "4.4억"
-   },
-   {
-    "apt": "선경2차",
-    "manwon": 45500,
-    "text": "4.6억",
-    "pyeong": 15,
-    "amountManwon": 45500,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2025.11.13",
-    "dateNum": 20251113,
-    "amountText": "4.6억"
-   },
-   {
-    "apt": "선경2차",
     "manwon": 42000,
     "text": "4.2억",
     "pyeong": 15,
@@ -652945,6 +652737,32 @@
     "jibun": "279-1",
     "date": "2025.10.15",
     "dateNum": 20251015,
+    "amountText": "4.5억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 45800,
+    "text": "4.6억",
+    "pyeong": 15,
+    "amountManwon": 45800,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2025.10.13",
+    "dateNum": 20251013,
+    "amountText": "4.6억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 45000,
+    "text": "4.5억",
+    "pyeong": 15,
+    "amountManwon": 45000,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2025.10.11",
+    "dateNum": 20251011,
     "amountText": "4.5억"
    },
    {
@@ -653469,32 +653287,6 @@
    },
    {
     "apt": "선경2차",
-    "manwon": 53800,
-    "text": "5.4억",
-    "pyeong": 15,
-    "amountManwon": 53800,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2022.05.30",
-    "dateNum": 20220530,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "선경2차",
-    "manwon": 59300,
-    "text": "5.9억",
-    "pyeong": 15,
-    "amountManwon": 59300,
-    "roadNm": "금상로",
-    "roadBon": "134",
-    "jibun": "279-1",
-    "date": "2022.05.06",
-    "dateNum": 20220506,
-    "amountText": "5.9억"
-   },
-   {
-    "apt": "선경2차",
     "manwon": 57500,
     "text": "5.8억",
     "pyeong": 15,
@@ -653573,19 +653365,32 @@
    },
    {
     "apt": "선경2차",
-    "manwon": 55600,
-    "text": "5.6억",
+    "manwon": 56800,
+    "text": "5.7억",
     "pyeong": 15,
-    "amountManwon": 55600,
+    "amountManwon": 56800,
     "roadNm": "금상로",
     "roadBon": "134",
     "jibun": "279-1",
-    "date": "2021.12.28",
-    "dateNum": 20211228,
-    "amountText": "5.6억"
+    "date": "2022.02.26",
+    "dateNum": 20220226,
+    "amountText": "5.7억"
+   },
+   {
+    "apt": "선경2차",
+    "manwon": 57000,
+    "text": "5.7억",
+    "pyeong": 15,
+    "amountManwon": 57000,
+    "roadNm": "금상로",
+    "roadBon": "134",
+    "jibun": "279-1",
+    "date": "2022.02.26",
+    "dateNum": 20220226,
+    "amountText": "5.7억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "중앙동힐스테이트2차@37.4362,127.1483": {
   "val": {
@@ -660533,24 +660338,11 @@
  },
  "진로@37.4511,127.156": {
   "val": {
-   "amountText": "8.6억",
-   "pyeong": 26,
-   "date": "2026.10.03"
+   "amountText": "7.9억",
+   "pyeong": 18,
+   "date": "2026.09.19"
   },
   "deals": [
-   {
-    "apt": "진로",
-    "manwon": 86000,
-    "text": "8.6억",
-    "pyeong": 26,
-    "amountManwon": 86000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.10.03",
-    "dateNum": 20261003,
-    "amountText": "8.6억"
-   },
    {
     "apt": "진로",
     "manwon": 79000,
@@ -660631,84 +660423,6 @@
    },
    {
     "apt": "진로",
-    "manwon": 69000,
-    "text": "6.9억",
-    "pyeong": 18,
-    "amountManwon": 69000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.05.29",
-    "dateNum": 20260529,
-    "amountText": "6.9억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 68000,
-    "text": "6.8억",
-    "pyeong": 18,
-    "amountManwon": 68000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.05.22",
-    "dateNum": 20260522,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 62500,
-    "text": "6.2억",
-    "pyeong": 26,
-    "amountManwon": 62500,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.05.02",
-    "dateNum": 20260502,
-    "amountText": "6.2억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 65000,
-    "text": "6.5억",
-    "pyeong": 18,
-    "amountManwon": 65000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.05.01",
-    "dateNum": 20260501,
-    "amountText": "6.5억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 60000,
-    "text": "6.0억",
-    "pyeong": 18,
-    "amountManwon": 60000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.04.25",
-    "dateNum": 20260425,
-    "amountText": "6.0억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 77000,
-    "text": "7.7억",
-    "pyeong": 26,
-    "amountManwon": 77000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2026.04.12",
-    "dateNum": 20260412,
-    "amountText": "7.7억"
-   },
-   {
-    "apt": "진로",
     "manwon": 63700,
     "text": "6.4억",
     "pyeong": 18,
@@ -660748,6 +660462,97 @@
    },
    {
     "apt": "진로",
+    "manwon": 57500,
+    "text": "5.8억",
+    "pyeong": 18,
+    "amountManwon": 57500,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.22",
+    "dateNum": 20260122,
+    "amountText": "5.8억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 62700,
+    "text": "6.3억",
+    "pyeong": 26,
+    "amountManwon": 62700,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.21",
+    "dateNum": 20260121,
+    "amountText": "6.3억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 63500,
+    "text": "6.4억",
+    "pyeong": 26,
+    "amountManwon": 63500,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.18",
+    "dateNum": 20260118,
+    "amountText": "6.4억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 67000,
+    "text": "6.7억",
+    "pyeong": 26,
+    "amountManwon": 67000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.10",
+    "dateNum": 20260110,
+    "amountText": "6.7억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 73500,
+    "text": "7.4억",
+    "pyeong": 26,
+    "amountManwon": 73500,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.09",
+    "dateNum": 20260109,
+    "amountText": "7.4억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 67900,
+    "text": "6.8억",
+    "pyeong": 26,
+    "amountManwon": 67900,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.07",
+    "dateNum": 20260107,
+    "amountText": "6.8억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 67900,
+    "text": "6.8억",
+    "pyeong": 26,
+    "amountManwon": 67900,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2026.01.07",
+    "dateNum": 20260107,
+    "amountText": "6.8억"
+   },
+   {
+    "apt": "진로",
     "manwon": 70000,
     "text": "7.0억",
     "pyeong": 26,
@@ -660784,32 +660589,6 @@
     "date": "2025.12.10",
     "dateNum": 20251210,
     "amountText": "5.6억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 55000,
-    "text": "5.5억",
-    "pyeong": 18,
-    "amountManwon": 55000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2025.11.20",
-    "dateNum": 20251120,
-    "amountText": "5.5억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 55000,
-    "text": "5.5억",
-    "pyeong": 18,
-    "amountManwon": 55000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2025.11.20",
-    "dateNum": 20251120,
-    "amountText": "5.5억"
    },
    {
     "apt": "진로",
@@ -660891,16 +660670,68 @@
    },
    {
     "apt": "진로",
-    "manwon": 56000,
-    "text": "5.6억",
-    "pyeong": 18,
-    "amountManwon": 56000,
+    "manwon": 59000,
+    "text": "5.9억",
+    "pyeong": 26,
+    "amountManwon": 59000,
     "roadNm": "단대로23번길",
     "roadBon": "32",
     "jibun": "124",
-    "date": "2025.07.01",
-    "dateNum": 20250701,
-    "amountText": "5.6억"
+    "date": "2025.06.23",
+    "dateNum": 20250623,
+    "amountText": "5.9억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 65000,
+    "text": "6.5억",
+    "pyeong": 26,
+    "amountManwon": 65000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2025.06.17",
+    "dateNum": 20250617,
+    "amountText": "6.5억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 65000,
+    "text": "6.5억",
+    "pyeong": 35,
+    "amountManwon": 65000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2025.06.11",
+    "dateNum": 20250611,
+    "amountText": "6.5억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 57000,
+    "text": "5.7억",
+    "pyeong": 18,
+    "amountManwon": 57000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2025.06.06",
+    "dateNum": 20250606,
+    "amountText": "5.7억"
+   },
+   {
+    "apt": "진로",
+    "manwon": 57000,
+    "text": "5.7억",
+    "pyeong": 18,
+    "amountManwon": 57000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2025.06.06",
+    "dateNum": 20250606,
+    "amountText": "5.7억"
    },
    {
     "apt": "진로",
@@ -660930,32 +660761,6 @@
    },
    {
     "apt": "진로",
-    "manwon": 54500,
-    "text": "5.4억",
-    "pyeong": 18,
-    "amountManwon": 54500,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2025.04.22",
-    "dateNum": 20250422,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 54500,
-    "text": "5.4억",
-    "pyeong": 18,
-    "amountManwon": 54500,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "진로",
     "manwon": 55000,
     "text": "5.5억",
     "pyeong": 18,
@@ -660978,19 +660783,6 @@
     "jibun": "124",
     "date": "2024.12.06",
     "dateNum": 20241206,
-    "amountText": "5.1억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 51000,
-    "text": "5.1억",
-    "pyeong": 18,
-    "amountManwon": 51000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2024.11.04",
-    "dateNum": 20241104,
     "amountText": "5.1억"
    },
    {
@@ -661164,6 +660956,19 @@
    },
    {
     "apt": "진로",
+    "manwon": 52000,
+    "text": "5.2억",
+    "pyeong": 18,
+    "amountManwon": 52000,
+    "roadNm": "단대로23번길",
+    "roadBon": "32",
+    "jibun": "124",
+    "date": "2024.08.02",
+    "dateNum": 20240802,
+    "amountText": "5.2억"
+   },
+   {
+    "apt": "진로",
     "manwon": 73000,
     "text": "7.3억",
     "pyeong": 35,
@@ -661187,32 +660992,6 @@
     "date": "2023.11.11",
     "dateNum": 20231111,
     "amountText": "4.7억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 50000,
-    "text": "5.0억",
-    "pyeong": 18,
-    "amountManwon": 50000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2023.08.18",
-    "dateNum": 20230818,
-    "amountText": "5.0억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 55000,
-    "text": "5.5억",
-    "pyeong": 18,
-    "amountManwon": 55000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2023.08.12",
-    "dateNum": 20230812,
-    "amountText": "5.5억"
    },
    {
     "apt": "진로",
@@ -661255,19 +661034,6 @@
    },
    {
     "apt": "진로",
-    "manwon": 53000,
-    "text": "5.3억",
-    "pyeong": 18,
-    "amountManwon": 53000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2023.02.24",
-    "dateNum": 20230224,
-    "amountText": "5.3억"
-   },
-   {
-    "apt": "진로",
     "manwon": 55000,
     "text": "5.5억",
     "pyeong": 26,
@@ -661291,82 +661057,17 @@
     "date": "2023.01.16",
     "dateNum": 20230116,
     "amountText": "7.4억"
-   },
-   {
-    "apt": "진로",
-    "manwon": 72000,
-    "text": "7.2억",
-    "pyeong": 35,
-    "amountManwon": 72000,
-    "roadNm": "단대로23번길",
-    "roadBon": "32",
-    "jibun": "124",
-    "date": "2022.03.29",
-    "dateNum": 20220329,
-    "amountText": "7.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "성남단대푸르지오@37.4503,127.1582": {
   "val": {
-   "amountText": "13.7억",
-   "pyeong": 35,
-   "date": "2026.11.06"
+   "amountText": "12.6억",
+   "pyeong": 18,
+   "date": "2026.09.30"
   },
   "deals": [
-   {
-    "apt": "단대푸르지오",
-    "manwon": 137000,
-    "text": "13.7억",
-    "pyeong": 35,
-    "amountManwon": 137000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2026.11.06",
-    "dateNum": 20261106,
-    "amountText": "13.7억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 130000,
-    "text": "13억",
-    "pyeong": 26,
-    "amountManwon": 130000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2026.11.04",
-    "dateNum": 20261104,
-    "amountText": "13억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 135000,
-    "text": "13.5억",
-    "pyeong": 35,
-    "amountManwon": 135000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2026.10.07",
-    "dateNum": 20261007,
-    "amountText": "13.5억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 139000,
-    "text": "13.9억",
-    "pyeong": 35,
-    "amountManwon": 139000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2026.10.03",
-    "dateNum": 20261003,
-    "amountText": "13.9억"
-   },
    {
     "apt": "단대푸르지오",
     "manwon": 126000,
@@ -661486,6 +661187,32 @@
    },
    {
     "apt": "단대푸르지오",
+    "manwon": 124000,
+    "text": "12.4억",
+    "pyeong": 26,
+    "amountManwon": 124000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2026.03.21",
+    "dateNum": 20260321,
+    "amountText": "12.4억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 134000,
+    "text": "13.4억",
+    "pyeong": 35,
+    "amountManwon": 134000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2026.03.21",
+    "dateNum": 20260321,
+    "amountText": "13.4억"
+   },
+   {
+    "apt": "단대푸르지오",
     "manwon": 118000,
     "text": "11.8억",
     "pyeong": 18,
@@ -661493,35 +661220,61 @@
     "roadNm": "산성대로437번길",
     "roadBon": "7",
     "jibun": "100",
-    "date": "2026.05.30",
-    "dateNum": 20260530,
+    "date": "2026.03.21",
+    "dateNum": 20260321,
     "amountText": "11.8억"
    },
    {
     "apt": "단대푸르지오",
-    "manwon": 120000,
-    "text": "12억",
-    "pyeong": 26,
-    "amountManwon": 120000,
+    "manwon": 108000,
+    "text": "10.8억",
+    "pyeong": 18,
+    "amountManwon": 108000,
     "roadNm": "산성대로437번길",
     "roadBon": "7",
     "jibun": "100",
-    "date": "2026.05.29",
-    "dateNum": 20260529,
-    "amountText": "12억"
+    "date": "2026.03.15",
+    "dateNum": 20260315,
+    "amountText": "10.8억"
    },
    {
     "apt": "단대푸르지오",
-    "manwon": 117000,
-    "text": "11.7억",
-    "pyeong": 18,
-    "amountManwon": 117000,
+    "manwon": 85000,
+    "text": "8.5억",
+    "pyeong": 26,
+    "amountManwon": 85000,
     "roadNm": "산성대로437번길",
     "roadBon": "7",
     "jibun": "100",
-    "date": "2026.05.21",
-    "dateNum": 20260521,
-    "amountText": "11.7억"
+    "date": "2026.03.14",
+    "dateNum": 20260314,
+    "amountText": "8.5억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 119100,
+    "text": "11.9억",
+    "pyeong": 26,
+    "amountManwon": 119100,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2026.03.09",
+    "dateNum": 20260309,
+    "amountText": "11.9억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 112000,
+    "text": "11.2억",
+    "pyeong": 18,
+    "amountManwon": 112000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2026.03.08",
+    "dateNum": 20260308,
+    "amountText": "11.2억"
    },
    {
     "apt": "단대푸르지오",
@@ -662084,45 +661837,6 @@
    },
    {
     "apt": "단대푸르지오",
-    "manwon": 81000,
-    "text": "8.1억",
-    "pyeong": 18,
-    "amountManwon": 81000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2023.08.15",
-    "dateNum": 20230815,
-    "amountText": "8.1억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 79000,
-    "text": "7.9억",
-    "pyeong": 18,
-    "amountManwon": 79000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2023.08.11",
-    "dateNum": 20230811,
-    "amountText": "7.9억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 77000,
-    "text": "7.7억",
-    "pyeong": 18,
-    "amountManwon": 77000,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2023.08.03",
-    "dateNum": 20230803,
-    "amountText": "7.7억"
-   },
-   {
-    "apt": "단대푸르지오",
     "manwon": 84700,
     "text": "8.5억",
     "pyeong": 26,
@@ -662146,6 +661860,45 @@
     "date": "2023.04.22",
     "dateNum": 20230422,
     "amountText": "7.4억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 87000,
+    "text": "8.7억",
+    "pyeong": 26,
+    "amountManwon": 87000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2023.04.21",
+    "dateNum": 20230421,
+    "amountText": "8.7억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 72000,
+    "text": "7.2억",
+    "pyeong": 18,
+    "amountManwon": 72000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2023.04.18",
+    "dateNum": 20230418,
+    "amountText": "7.2억"
+   },
+   {
+    "apt": "단대푸르지오",
+    "manwon": 60000,
+    "text": "6.0억",
+    "pyeong": 26,
+    "amountManwon": 60000,
+    "roadNm": "산성대로437번길",
+    "roadBon": "7",
+    "jibun": "100",
+    "date": "2023.04.12",
+    "dateNum": 20230412,
+    "amountText": "6.0억"
    },
    {
     "apt": "단대푸르지오",
@@ -662253,19 +662006,6 @@
    },
    {
     "apt": "단대푸르지오",
-    "manwon": 119500,
-    "text": "12억",
-    "pyeong": 26,
-    "amountManwon": 119500,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2022.03.22",
-    "dateNum": 20220322,
-    "amountText": "12억"
-   },
-   {
-    "apt": "단대푸르지오",
     "manwon": 107000,
     "text": "10.7억",
     "pyeong": 26,
@@ -662289,35 +662029,9 @@
     "date": "2022.01.09",
     "dateNum": 20220109,
     "amountText": "9.1억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 106500,
-    "text": "10.6억",
-    "pyeong": 26,
-    "amountManwon": 106500,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2021.12.17",
-    "dateNum": 20211217,
-    "amountText": "10.6억"
-   },
-   {
-    "apt": "단대푸르지오",
-    "manwon": 96500,
-    "text": "9.6억",
-    "pyeong": 18,
-    "amountManwon": 96500,
-    "roadNm": "산성대로437번길",
-    "roadBon": "7",
-    "jibun": "100",
-    "date": "2021.12.04",
-    "dateNum": 20211204,
-    "amountText": "9.6억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "두산@37.445,127.1495": {
   "val": {
@@ -816099,11 +815813,37 @@
  },
  "힐스테이트삼동역@37.4097,127.1984": {
   "val": {
-   "amountText": "6.2억",
-   "pyeong": 19,
-   "date": "2026.10.31"
+   "amountText": "7.6억",
+   "pyeong": 23,
+   "date": "2026.12.06"
   },
   "deals": [
+   {
+    "apt": "힐스테이트삼동역",
+    "manwon": 75500,
+    "text": "7.6억",
+    "pyeong": 23,
+    "amountManwon": 75500,
+    "roadNm": "고불로",
+    "roadBon": "461",
+    "jibun": "505",
+    "date": "2026.12.06",
+    "dateNum": 20261206,
+    "amountText": "7.6억"
+   },
+   {
+    "apt": "힐스테이트삼동역",
+    "manwon": 64500,
+    "text": "6.4억",
+    "pyeong": 19,
+    "amountManwon": 64500,
+    "roadNm": "고불로",
+    "roadBon": "461",
+    "jibun": "505",
+    "date": "2026.11.27",
+    "dateNum": 20261127,
+    "amountText": "6.4억"
+   },
    {
     "apt": "힐스테이트삼동역",
     "manwon": 62500,
@@ -816288,32 +816028,6 @@
    },
    {
     "apt": "힐스테이트삼동역",
-    "manwon": 69500,
-    "text": "7.0억",
-    "pyeong": 23,
-    "amountManwon": 69500,
-    "roadNm": "고불로",
-    "roadBon": "461",
-    "jibun": "505",
-    "date": "2026.06.13",
-    "dateNum": 20260613,
-    "amountText": "7.0억"
-   },
-   {
-    "apt": "힐스테이트삼동역",
-    "manwon": 63000,
-    "text": "6.3억",
-    "pyeong": 19,
-    "amountManwon": 63000,
-    "roadNm": "고불로",
-    "roadBon": "461",
-    "jibun": "505",
-    "date": "2026.06.13",
-    "dateNum": 20260613,
-    "amountText": "6.3억"
-   },
-   {
-    "apt": "힐스테이트삼동역",
     "manwon": 66500,
     "text": "6.6억",
     "pyeong": 23,
@@ -816350,32 +816064,6 @@
     "date": "2025.12.07",
     "dateNum": 20251207,
     "amountText": "6.4억"
-   },
-   {
-    "apt": "힐스테이트삼동역",
-    "manwon": 61500,
-    "text": "6.2억",
-    "pyeong": 19,
-    "amountManwon": 61500,
-    "roadNm": "고불로",
-    "roadBon": "461",
-    "jibun": "505",
-    "date": "2025.11.27",
-    "dateNum": 20251127,
-    "amountText": "6.2억"
-   },
-   {
-    "apt": "힐스테이트삼동역",
-    "manwon": 63000,
-    "text": "6.3억",
-    "pyeong": 23,
-    "amountManwon": 63000,
-    "roadNm": "고불로",
-    "roadBon": "461",
-    "jibun": "505",
-    "date": "2025.11.01",
-    "dateNum": 20251101,
-    "amountText": "6.3억"
    },
    {
     "apt": "힐스테이트삼동역",
@@ -816519,9 +816207,22 @@
     "date": "2025.05.27",
     "dateNum": 20250527,
     "amountText": "7.2억"
+   },
+   {
+    "apt": "힐스테이트삼동역",
+    "manwon": 69000,
+    "text": "6.9억",
+    "pyeong": 23,
+    "amountManwon": 69000,
+    "roadNm": "고불로",
+    "roadBon": "461",
+    "jibun": "505",
+    "date": "2025.03.03",
+    "dateNum": 20250303,
+    "amountText": "6.9억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "e편한세상광주역1단지@37.4001,127.2457": {
   "val": {
@@ -845654,11 +845355,76 @@
  },
  "힐스테이트태전6(1615동~1620동)@37.3788,127.2267": {
   "val": {
-   "amountText": "4.8억",
-   "pyeong": 18,
-   "date": "2026.11.10"
+   "amountText": "6.3억",
+   "pyeong": 26,
+   "date": "2026.12.05"
   },
   "deals": [
+   {
+    "apt": "오포자이디오브(3단지)",
+    "manwon": 62650,
+    "text": "6.3억",
+    "pyeong": 26,
+    "amountManwon": 62650,
+    "roadNm": "고산별빛1로",
+    "roadBon": "11",
+    "jibun": "704",
+    "date": "2026.12.05",
+    "dateNum": 20261205,
+    "amountText": "6.3억"
+   },
+   {
+    "apt": "오포자이디오브(3단지)",
+    "manwon": 73000,
+    "text": "7.3억",
+    "pyeong": 26,
+    "amountManwon": 73000,
+    "roadNm": "고산별빛1로",
+    "roadBon": "11",
+    "jibun": "704",
+    "date": "2026.12.03",
+    "dateNum": 20261203,
+    "amountText": "7.3억"
+   },
+   {
+    "apt": "오포자이디오브(3단지)",
+    "manwon": 62250,
+    "text": "6.2억",
+    "pyeong": 26,
+    "amountManwon": 62250,
+    "roadNm": "고산별빛1로",
+    "roadBon": "11",
+    "jibun": "704",
+    "date": "2026.11.28",
+    "dateNum": 20261128,
+    "amountText": "6.2억"
+   },
+   {
+    "apt": "오포자이디오브(3단지)",
+    "manwon": 63700,
+    "text": "6.4억",
+    "pyeong": 26,
+    "amountManwon": 63700,
+    "roadNm": "고산별빛1로",
+    "roadBon": "11",
+    "jibun": "704",
+    "date": "2026.11.27",
+    "dateNum": 20261127,
+    "amountText": "6.4억"
+   },
+   {
+    "apt": "힐스테이트태전6(1615동~1620동)",
+    "manwon": 48000,
+    "text": "4.8억",
+    "pyeong": 18,
+    "amountManwon": 48000,
+    "roadNm": "태성로",
+    "roadBon": "130",
+    "jibun": "704",
+    "date": "2026.11.21",
+    "dateNum": 20261121,
+    "amountText": "4.8억"
+   },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
     "manwon": 48000,
@@ -845804,71 +845570,6 @@
    },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 54000,
-    "text": "5.4억",
-    "pyeong": 22,
-    "amountManwon": 54000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2026.09.13",
-    "dateNum": 20260913,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 54500,
-    "text": "5.4억",
-    "pyeong": 22,
-    "amountManwon": 54500,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2026.09.07",
-    "dateNum": 20260907,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 46700,
-    "text": "4.7억",
-    "pyeong": 18,
-    "amountManwon": 46700,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2026.09.01",
-    "dateNum": 20260901,
-    "amountText": "4.7억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 60000,
-    "text": "6.0억",
-    "pyeong": 26,
-    "amountManwon": 60000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2026.08.29",
-    "dateNum": 20260829,
-    "amountText": "6.0억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 48700,
-    "text": "4.9억",
-    "pyeong": 18,
-    "amountManwon": 48700,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2026.08.29",
-    "dateNum": 20260829,
-    "amountText": "4.9억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
     "manwon": 44000,
     "text": "4.4억",
     "pyeong": 18,
@@ -845892,58 +845593,6 @@
     "date": "2025.12.13",
     "dateNum": 20251213,
     "amountText": "5.0억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 61000,
-    "text": "6.1억",
-    "pyeong": 26,
-    "amountManwon": 61000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2025.11.22",
-    "dateNum": 20251122,
-    "amountText": "6.1억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 49000,
-    "text": "4.9억",
-    "pyeong": 20,
-    "amountManwon": 49000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2025.11.08",
-    "dateNum": 20251108,
-    "amountText": "4.9억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 47000,
-    "text": "4.7억",
-    "pyeong": 18,
-    "amountManwon": 47000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2025.11.03",
-    "dateNum": 20251103,
-    "amountText": "4.7억"
-   },
-   {
-    "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 47000,
-    "text": "4.7억",
-    "pyeong": 18,
-    "amountManwon": 47000,
-    "roadNm": "태성로",
-    "roadBon": "130",
-    "jibun": "704",
-    "date": "2025.11.03",
-    "dateNum": 20251103,
-    "amountText": "4.7억"
    },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
@@ -846074,6 +845723,58 @@
     "date": "2025.07.07",
     "dateNum": 20250707,
     "amountText": "4.5억"
+   },
+   {
+    "apt": "힐스테이트태전6(1615동~1620동)",
+    "manwon": 52700,
+    "text": "5.3억",
+    "pyeong": 22,
+    "amountManwon": 52700,
+    "roadNm": "태성로",
+    "roadBon": "130",
+    "jibun": "704",
+    "date": "2025.07.05",
+    "dateNum": 20250705,
+    "amountText": "5.3억"
+   },
+   {
+    "apt": "힐스테이트태전6(1615동~1620동)",
+    "manwon": 43200,
+    "text": "4.3억",
+    "pyeong": 18,
+    "amountManwon": 43200,
+    "roadNm": "태성로",
+    "roadBon": "130",
+    "jibun": "704",
+    "date": "2025.07.05",
+    "dateNum": 20250705,
+    "amountText": "4.3억"
+   },
+   {
+    "apt": "오포자이디오브(3단지)",
+    "manwon": 59500,
+    "text": "6.0억",
+    "pyeong": 26,
+    "amountManwon": 59500,
+    "roadNm": "고산별빛1로",
+    "roadBon": "11",
+    "jibun": "704",
+    "date": "2025.07.01",
+    "dateNum": 20250701,
+    "amountText": "6.0억"
+   },
+   {
+    "apt": "힐스테이트태전6(1615동~1620동)",
+    "manwon": 43000,
+    "text": "4.3억",
+    "pyeong": 18,
+    "amountManwon": 43000,
+    "roadNm": "태성로",
+    "roadBon": "130",
+    "jibun": "704",
+    "date": "2025.06.27",
+    "dateNum": 20250627,
+    "amountText": "4.3억"
    },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
@@ -846272,16 +845973,16 @@
    },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
-    "manwon": 51700,
-    "text": "5.2억",
-    "pyeong": 22,
-    "amountManwon": 51700,
+    "manwon": 41700,
+    "text": "4.2억",
+    "pyeong": 18,
+    "amountManwon": 41700,
     "roadNm": "태성로",
     "roadBon": "130",
     "jibun": "704",
-    "date": "2024.07.22",
-    "dateNum": 20240722,
-    "amountText": "5.2억"
+    "date": "2024.06.06",
+    "dateNum": 20240606,
+    "amountText": "4.2억"
    },
    {
     "apt": "힐스테이트태전6(1615동~1620동)",
@@ -846570,15 +846271,28 @@
     "amountText": "6.7억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "더샵오포센트럴포레@37.3767,127.229": {
   "val": {
-   "amountText": "7.7억",
+   "amountText": "7.6억",
    "pyeong": 26,
-   "date": "2026.11.18"
+   "date": "2026.11.20"
   },
   "deals": [
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 76000,
+    "text": "7.6억",
+    "pyeong": 26,
+    "amountManwon": 76000,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2026.11.20",
+    "dateNum": 20261120,
+    "amountText": "7.6억"
+   },
    {
     "apt": "더샵오포센트럴포레",
     "manwon": 76800,
@@ -846776,19 +846490,6 @@
    },
    {
     "apt": "더샵오포센트럴포레",
-    "manwon": 62500,
-    "text": "6.2억",
-    "pyeong": 23,
-    "amountManwon": 62500,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2026.09.17",
-    "dateNum": 20260917,
-    "amountText": "6.2억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
     "manwon": 59900,
     "text": "6.0억",
     "pyeong": 23,
@@ -846906,84 +846607,6 @@
    },
    {
     "apt": "더샵오포센트럴포레",
-    "manwon": 69200,
-    "text": "6.9억",
-    "pyeong": 26,
-    "amountManwon": 69200,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.28",
-    "dateNum": 20251128,
-    "amountText": "6.9억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
-    "manwon": 68500,
-    "text": "6.8억",
-    "pyeong": 26,
-    "amountManwon": 68500,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.23",
-    "dateNum": 20251123,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
-    "manwon": 68900,
-    "text": "6.9억",
-    "pyeong": 26,
-    "amountManwon": 68900,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.23",
-    "dateNum": 20251123,
-    "amountText": "6.9억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
-    "manwon": 70000,
-    "text": "7.0억",
-    "pyeong": 26,
-    "amountManwon": 70000,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.22",
-    "dateNum": 20251122,
-    "amountText": "7.0억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
-    "manwon": 63000,
-    "text": "6.3억",
-    "pyeong": 23,
-    "amountManwon": 63000,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.13",
-    "dateNum": 20251113,
-    "amountText": "6.3억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
-    "manwon": 68800,
-    "text": "6.9억",
-    "pyeong": 26,
-    "amountManwon": 68800,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2025.11.08",
-    "dateNum": 20251108,
-    "amountText": "6.9억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
     "manwon": 70000,
     "text": "7.0억",
     "pyeong": 26,
@@ -846994,6 +846617,84 @@
     "date": "2025.10.30",
     "dateNum": 20251030,
     "amountText": "7.0억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 67000,
+    "text": "6.7억",
+    "pyeong": 26,
+    "amountManwon": 67000,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.26",
+    "dateNum": 20251026,
+    "amountText": "6.7억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 69000,
+    "text": "6.9억",
+    "pyeong": 26,
+    "amountManwon": 69000,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.25",
+    "dateNum": 20251025,
+    "amountText": "6.9억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 62500,
+    "text": "6.2억",
+    "pyeong": 23,
+    "amountManwon": 62500,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.21",
+    "dateNum": 20251021,
+    "amountText": "6.2억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 62000,
+    "text": "6.2억",
+    "pyeong": 23,
+    "amountManwon": 62000,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.20",
+    "dateNum": 20251020,
+    "amountText": "6.2억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 69300,
+    "text": "6.9억",
+    "pyeong": 26,
+    "amountManwon": 69300,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.20",
+    "dateNum": 20251020,
+    "amountText": "6.9억"
+   },
+   {
+    "apt": "더샵오포센트럴포레",
+    "manwon": 51500,
+    "text": "5.2억",
+    "pyeong": 18,
+    "amountManwon": 51500,
+    "roadNm": "태성1로",
+    "roadBon": "16",
+    "jibun": "654",
+    "date": "2025.10.19",
+    "dateNum": 20251019,
+    "amountText": "5.2억"
    },
    {
     "apt": "더샵오포센트럴포레",
@@ -847257,19 +846958,6 @@
    },
    {
     "apt": "더샵오포센트럴포레",
-    "manwon": 64000,
-    "text": "6.4억",
-    "pyeong": 26,
-    "amountManwon": 64000,
-    "roadNm": "태성1로",
-    "roadBon": "16",
-    "jibun": "654",
-    "date": "2022.09.21",
-    "dateNum": 20220921,
-    "amountText": "6.4억"
-   },
-   {
-    "apt": "더샵오포센트럴포레",
     "manwon": 65000,
     "text": "6.5억",
     "pyeong": 26,
@@ -847282,7 +846970,7 @@
     "amountText": "6.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "오포자이오브제C-1BL@37.3717,127.2171": {
   "val": {
@@ -1015035,128 +1014723,11 @@
  },
  "호반써밋고덕국제신도시에듀파크@37.0371,127.0307": {
   "val": {
-   "amountText": "6.2억",
+   "amountText": "6.0억",
    "pyeong": 26,
-   "date": "2026.11.17"
+   "date": "2026.10.31"
   },
   "deals": [
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 62000,
-    "text": "6.2억",
-    "pyeong": 26,
-    "amountManwon": 62000,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.17",
-    "dateNum": 20261117,
-    "amountText": "6.2억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 62800,
-    "text": "6.3억",
-    "pyeong": 25,
-    "amountManwon": 62800,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.14",
-    "dateNum": 20261114,
-    "amountText": "6.3억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 54000,
-    "text": "5.4억",
-    "pyeong": 26,
-    "amountManwon": 54000,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "5.4억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 56450,
-    "text": "5.6억",
-    "pyeong": 26,
-    "amountManwon": 56450,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "5.6억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 63000,
-    "text": "6.3억",
-    "pyeong": 25,
-    "amountManwon": 63000,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.11",
-    "dateNum": 20261111,
-    "amountText": "6.3억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 64000,
-    "text": "6.4억",
-    "pyeong": 25,
-    "amountManwon": 64000,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.08",
-    "dateNum": 20261108,
-    "amountText": "6.4억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 65750,
-    "text": "6.6억",
-    "pyeong": 26,
-    "amountManwon": 65750,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.05",
-    "dateNum": 20261105,
-    "amountText": "6.6억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 64500,
-    "text": "6.4억",
-    "pyeong": 25,
-    "amountManwon": 64500,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.03",
-    "dateNum": 20261103,
-    "amountText": "6.4억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 59300,
-    "text": "5.9억",
-    "pyeong": 26,
-    "amountManwon": 59300,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2026.11.01",
-    "dateNum": 20261101,
-    "amountText": "5.9억"
-   },
    {
     "apt": "호반써밋고덕국제신도시에듀파크",
     "manwon": 60000,
@@ -1015246,6 +1014817,123 @@
     "jibun": "2664-2",
     "date": "2026.10.24",
     "dateNum": 20261024,
+    "amountText": "6.4억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 66000,
+    "text": "6.6억",
+    "pyeong": 26,
+    "amountManwon": 66000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.24",
+    "dateNum": 20261024,
+    "amountText": "6.6억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 56500,
+    "text": "5.6억",
+    "pyeong": 26,
+    "amountManwon": 56500,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.07",
+    "dateNum": 20261007,
+    "amountText": "5.6억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 62500,
+    "text": "6.2억",
+    "pyeong": 26,
+    "amountManwon": 62500,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.06",
+    "dateNum": 20261006,
+    "amountText": "6.2억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 59000,
+    "text": "5.9억",
+    "pyeong": 26,
+    "amountManwon": 59000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.03",
+    "dateNum": 20261003,
+    "amountText": "5.9억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 60000,
+    "text": "6.0억",
+    "pyeong": 26,
+    "amountManwon": 60000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.02",
+    "dateNum": 20261002,
+    "amountText": "6.0억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 58000,
+    "text": "5.8억",
+    "pyeong": 26,
+    "amountManwon": 58000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.10.01",
+    "dateNum": 20261001,
+    "amountText": "5.8억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 59000,
+    "text": "5.9억",
+    "pyeong": 26,
+    "amountManwon": 59000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.09.19",
+    "dateNum": 20260919,
+    "amountText": "5.9억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 64000,
+    "text": "6.4억",
+    "pyeong": 25,
+    "amountManwon": 64000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.09.08",
+    "dateNum": 20260908,
+    "amountText": "6.4억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 64000,
+    "text": "6.4억",
+    "pyeong": 25,
+    "amountManwon": 64000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2026.07.16",
+    "dateNum": 20260716,
     "amountText": "6.4억"
    },
    {
@@ -1015510,32 +1015198,6 @@
    },
    {
     "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 65000,
-    "text": "6.5억",
-    "pyeong": 26,
-    "amountManwon": 65000,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2024.10.20",
-    "dateNum": 20241020,
-    "amountText": "6.5억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 62500,
-    "text": "6.2억",
-    "pyeong": 26,
-    "amountManwon": 62500,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2024.10.20",
-    "dateNum": 20241020,
-    "amountText": "6.2억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
     "manwon": 60000,
     "text": "6.0억",
     "pyeong": 26,
@@ -1015663,6 +1015325,32 @@
     "date": "2024.07.28",
     "dateNum": 20240728,
     "amountText": "5.9억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 64000,
+    "text": "6.4억",
+    "pyeong": 25,
+    "amountManwon": 64000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2024.07.27",
+    "dateNum": 20240727,
+    "amountText": "6.4억"
+   },
+   {
+    "apt": "호반써밋고덕국제신도시에듀파크",
+    "manwon": 63000,
+    "text": "6.3억",
+    "pyeong": 25,
+    "amountManwon": 63000,
+    "roadNm": "고덕로",
+    "roadBon": "270",
+    "jibun": "2664-2",
+    "date": "2024.07.27",
+    "dateNum": 20240727,
+    "amountText": "6.3억"
    },
    {
     "apt": "호반써밋고덕국제신도시에듀파크",
@@ -1015819,108 +1015507,17 @@
     "date": "2022.09.17",
     "dateNum": 20220917,
     "amountText": "6.4억"
-   },
-   {
-    "apt": "호반써밋고덕국제신도시에듀파크",
-    "manwon": 53648,
-    "text": "5.4억",
-    "pyeong": 25,
-    "amountManwon": 53648,
-    "roadNm": "고덕로",
-    "roadBon": "270",
-    "jibun": "2664-2",
-    "date": "2022.06.07",
-    "dateNum": 20220607,
-    "amountText": "5.4억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "고덕국제신도시제일풍경채3차센텀@37.0388,127.0288": {
   "val": {
-   "amountText": "6.8억",
+   "amountText": "7.2억",
    "pyeong": 26,
-   "date": "2026.11.13"
+   "date": "2026.10.31"
   },
   "deals": [
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 68500,
-    "text": "6.8억",
-    "pyeong": 26,
-    "amountManwon": 68500,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 68500,
-    "text": "6.8억",
-    "pyeong": 26,
-    "amountManwon": 68500,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 68500,
-    "text": "6.8억",
-    "pyeong": 26,
-    "amountManwon": 68500,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 76500,
-    "text": "7.6억",
-    "pyeong": 26,
-    "amountManwon": 76500,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.08",
-    "dateNum": 20261108,
-    "amountText": "7.6억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 76500,
-    "text": "7.6억",
-    "pyeong": 26,
-    "amountManwon": 76500,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.08",
-    "dateNum": 20261108,
-    "amountText": "7.6억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 61000,
-    "text": "6.1억",
-    "pyeong": 23,
-    "amountManwon": 61000,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2026.11.01",
-    "dateNum": 20261101,
-    "amountText": "6.1억"
-   },
    {
     "apt": "고덕국제신도시제일풍경채3차센텀",
     "manwon": 71500,
@@ -1016050,6 +1015647,84 @@
     "date": "2026.09.01",
     "dateNum": 20260901,
     "amountText": "7.2억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 69000,
+    "text": "6.9억",
+    "pyeong": 26,
+    "amountManwon": 69000,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.30",
+    "dateNum": 20260730,
+    "amountText": "6.9억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 61000,
+    "text": "6.1억",
+    "pyeong": 23,
+    "amountManwon": 61000,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.30",
+    "dateNum": 20260730,
+    "amountText": "6.1억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 69000,
+    "text": "6.9억",
+    "pyeong": 26,
+    "amountManwon": 69000,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.25",
+    "dateNum": 20260725,
+    "amountText": "6.9억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 69000,
+    "text": "6.9억",
+    "pyeong": 26,
+    "amountManwon": 69000,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.22",
+    "dateNum": 20260722,
+    "amountText": "6.9억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 70000,
+    "text": "7.0억",
+    "pyeong": 26,
+    "amountManwon": 70000,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.19",
+    "dateNum": 20260719,
+    "amountText": "7.0억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채3차센텀",
+    "manwon": 66300,
+    "text": "6.6억",
+    "pyeong": 26,
+    "amountManwon": 66300,
+    "roadNm": "고덕로",
+    "roadBon": "271",
+    "jibun": "2518-1",
+    "date": "2026.07.07",
+    "dateNum": 20260707,
+    "amountText": "6.6억"
    },
    {
     "apt": "고덕국제신도시제일풍경채3차센텀",
@@ -1016283,32 +1015958,6 @@
     "jibun": "2518-1",
     "date": "2024.11.30",
     "dateNum": 20241130,
-    "amountText": "6.6억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 59800,
-    "text": "6.0억",
-    "pyeong": 23,
-    "amountManwon": 59800,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2024.10.26",
-    "dateNum": 20241026,
-    "amountText": "6.0억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채3차센텀",
-    "manwon": 66000,
-    "text": "6.6억",
-    "pyeong": 26,
-    "amountManwon": 66000,
-    "roadNm": "고덕로",
-    "roadBon": "271",
-    "jibun": "2518-1",
-    "date": "2024.10.12",
-    "dateNum": 20241012,
     "amountText": "6.6억"
    },
    {
@@ -1016572,93 +1016221,15 @@
     "amountText": "5.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "고덕국제신도시제일풍경채2차에듀@37.0402,127.0271": {
   "val": {
-   "amountText": "7.8억",
+   "amountText": "7.4억",
    "pyeong": 26,
-   "date": "2026.11.12"
+   "date": "2026.10.28"
   },
   "deals": [
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 78000,
-    "text": "7.8억",
-    "pyeong": 26,
-    "amountManwon": 78000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.12",
-    "dateNum": 20261112,
-    "amountText": "7.8억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 73000,
-    "text": "7.3억",
-    "pyeong": 26,
-    "amountManwon": 73000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.11",
-    "dateNum": 20261111,
-    "amountText": "7.3억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 79000,
-    "text": "7.9억",
-    "pyeong": 26,
-    "amountManwon": 79000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.08",
-    "dateNum": 20261108,
-    "amountText": "7.9억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 74000,
-    "text": "7.4억",
-    "pyeong": 26,
-    "amountManwon": 74000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.07",
-    "dateNum": 20261107,
-    "amountText": "7.4억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 74000,
-    "text": "7.4억",
-    "pyeong": 26,
-    "amountManwon": 74000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.06",
-    "dateNum": 20261106,
-    "amountText": "7.4억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 73800,
-    "text": "7.4억",
-    "pyeong": 26,
-    "amountManwon": 73800,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2026.11.01",
-    "dateNum": 20261101,
-    "amountText": "7.4억"
-   },
    {
     "apt": "고덕국제신도시제일풍경채2차에듀",
     "manwon": 74300,
@@ -1016788,6 +1016359,84 @@
     "date": "2026.09.29",
     "dateNum": 20260929,
     "amountText": "7.0억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 67500,
+    "text": "6.8억",
+    "pyeong": 26,
+    "amountManwon": 67500,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.27",
+    "dateNum": 20260927,
+    "amountText": "6.8억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 64800,
+    "text": "6.5억",
+    "pyeong": 26,
+    "amountManwon": 64800,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.26",
+    "dateNum": 20260926,
+    "amountText": "6.5억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 60600,
+    "text": "6.1억",
+    "pyeong": 23,
+    "amountManwon": 60600,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.23",
+    "dateNum": 20260923,
+    "amountText": "6.1억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 74000,
+    "text": "7.4억",
+    "pyeong": 26,
+    "amountManwon": 74000,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.20",
+    "dateNum": 20260920,
+    "amountText": "7.4억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 67500,
+    "text": "6.8억",
+    "pyeong": 26,
+    "amountManwon": 67500,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.16",
+    "dateNum": 20260916,
+    "amountText": "6.8억"
+   },
+   {
+    "apt": "고덕국제신도시제일풍경채2차에듀",
+    "manwon": 68500,
+    "text": "6.8억",
+    "pyeong": 26,
+    "amountManwon": 68500,
+    "roadNm": "고덕국제8로",
+    "roadBon": "100",
+    "jibun": "2501-1",
+    "date": "2026.09.13",
+    "dateNum": 20260913,
+    "amountText": "6.8억"
    },
    {
     "apt": "고덕국제신도시제일풍경채2차에듀",
@@ -1017142,19 +1016791,6 @@
    },
    {
     "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 57000,
-    "text": "5.7억",
-    "pyeong": 26,
-    "amountManwon": 57000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2024.10.21",
-    "dateNum": 20241021,
-    "amountText": "5.7억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
     "manwon": 65000,
     "text": "6.5억",
     "pyeong": 26,
@@ -1017337,58 +1016973,6 @@
    },
    {
     "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 48000,
-    "text": "4.8억",
-    "pyeong": 26,
-    "amountManwon": 48000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2023.03.31",
-    "dateNum": 20230331,
-    "amountText": "4.8억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 47160,
-    "text": "4.7억",
-    "pyeong": 26,
-    "amountManwon": 47160,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2023.03.20",
-    "dateNum": 20230320,
-    "amountText": "4.7억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 52000,
-    "text": "5.2억",
-    "pyeong": 26,
-    "amountManwon": 52000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2023.03.18",
-    "dateNum": 20230318,
-    "amountText": "5.2억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
-    "manwon": 53000,
-    "text": "5.3억",
-    "pyeong": 26,
-    "amountManwon": 53000,
-    "roadNm": "고덕국제8로",
-    "roadBon": "100",
-    "jibun": "2501-1",
-    "date": "2023.03.17",
-    "dateNum": 20230317,
-    "amountText": "5.3억"
-   },
-   {
-    "apt": "고덕국제신도시제일풍경채2차에듀",
     "manwon": 45800,
     "text": "4.6억",
     "pyeong": 26,
@@ -1017401,7 +1016985,7 @@
     "amountText": "4.6억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "고덕국제신도시파라곤에듀포레@37.042,127.0253": {
   "val": {
@@ -1019180,24 +1018764,11 @@
  },
  "호반써밋고덕신도시@37.0417,127.0409": {
   "val": {
-   "amountText": "7.0억",
+   "amountText": "6.8억",
    "pyeong": 26,
-   "date": "2026.11.13"
+   "date": "2026.10.24"
   },
   "deals": [
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 70000,
-    "text": "7.0억",
-    "pyeong": 26,
-    "amountManwon": 70000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2026.11.13",
-    "dateNum": 20261113,
-    "amountText": "7.0억"
-   },
    {
     "apt": "호반써밋고덕신도시",
     "manwon": 68500,
@@ -1019262,58 +1018833,6 @@
     "date": "2026.09.02",
     "dateNum": 20260902,
     "amountText": "6.8억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 67800,
-    "text": "6.8억",
-    "pyeong": 26,
-    "amountManwon": 67800,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2026.08.26",
-    "dateNum": 20260826,
-    "amountText": "6.8억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 64000,
-    "text": "6.4억",
-    "pyeong": 26,
-    "amountManwon": 64000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2026.08.17",
-    "dateNum": 20260817,
-    "amountText": "6.4억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 79500,
-    "text": "8.0억",
-    "pyeong": 31,
-    "amountManwon": 79500,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2026.08.08",
-    "dateNum": 20260808,
-    "amountText": "8.0억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 79500,
-    "text": "8.0억",
-    "pyeong": 31,
-    "amountManwon": 79500,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2026.08.08",
-    "dateNum": 20260808,
-    "amountText": "8.0억"
    },
    {
     "apt": "호반써밋고덕신도시",
@@ -1019392,6 +1018911,71 @@
     "date": "2026.06.13",
     "dateNum": 20260613,
     "amountText": "6.5억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 84500,
+    "text": "8.4억",
+    "pyeong": 31,
+    "amountManwon": 84500,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2026.06.07",
+    "dateNum": 20260607,
+    "amountText": "8.4억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 75000,
+    "text": "7.5억",
+    "pyeong": 31,
+    "amountManwon": 75000,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2026.04.23",
+    "dateNum": 20260423,
+    "amountText": "7.5억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 84500,
+    "text": "8.4억",
+    "pyeong": 31,
+    "amountManwon": 84500,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2026.04.20",
+    "dateNum": 20260420,
+    "amountText": "8.4억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 74000,
+    "text": "7.4억",
+    "pyeong": 31,
+    "amountManwon": 74000,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2026.04.15",
+    "dateNum": 20260415,
+    "amountText": "7.4억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 63000,
+    "text": "6.3억",
+    "pyeong": 26,
+    "amountManwon": 63000,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2026.04.14",
+    "dateNum": 20260414,
+    "amountText": "6.3억"
    },
    {
     "apt": "호반써밋고덕신도시",
@@ -1019623,19 +1019207,6 @@
     "roadNm": "고덕국제1로",
     "roadBon": "50",
     "jibun": "2619-1",
-    "date": "2024.10.16",
-    "dateNum": 20241016,
-    "amountText": "6.7억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 67000,
-    "text": "6.7억",
-    "pyeong": 26,
-    "amountManwon": 67000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
     "date": "2024.09.20",
     "dateNum": 20240920,
     "amountText": "6.7억"
@@ -1019808,6 +1019379,19 @@
     "date": "2024.06.16",
     "dateNum": 20240616,
     "amountText": "7.9억"
+   },
+   {
+    "apt": "호반써밋고덕신도시",
+    "manwon": 83000,
+    "text": "8.3억",
+    "pyeong": 31,
+    "amountManwon": 83000,
+    "roadNm": "고덕국제1로",
+    "roadBon": "50",
+    "jibun": "2619-1",
+    "date": "2024.06.12",
+    "dateNum": 20240612,
+    "amountText": "8.3억"
    },
    {
     "apt": "호반써밋고덕신도시",
@@ -1020032,19 +1019616,6 @@
    },
    {
     "apt": "호반써밋고덕신도시",
-    "manwon": 87000,
-    "text": "8.7억",
-    "pyeong": 31,
-    "amountManwon": 87000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2022.10.14",
-    "dateNum": 20221014,
-    "amountText": "8.7억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
     "manwon": 68674,
     "text": "6.9억",
     "pyeong": 31,
@@ -1020120,35 +1019691,9 @@
     "date": "2022.01.04",
     "dateNum": 20220104,
     "amountText": "6.5억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 116000,
-    "text": "11.6억",
-    "pyeong": 31,
-    "amountManwon": 116000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2021.12.30",
-    "dateNum": 20211230,
-    "amountText": "11.6억"
-   },
-   {
-    "apt": "호반써밋고덕신도시",
-    "manwon": 64000,
-    "text": "6.4억",
-    "pyeong": 29,
-    "amountManwon": 64000,
-    "roadNm": "고덕국제1로",
-    "roadBon": "50",
-    "jibun": "2619-1",
-    "date": "2021.12.15",
-    "dateNum": 20211215,
-    "amountText": "6.4억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "힐스테이트고덕스카이시티@37.044,127.0403": {
   "val": {
@@ -1383907,11 +1383452,24 @@
  },
  "대치동부센트레빌@37.4928,127.0558": {
   "val": {
-   "amountText": "60억",
-   "pyeong": 44,
-   "date": "2026.09.04"
+   "amountText": "51억",
+   "pyeong": 37,
+   "date": "2026.10.02"
   },
   "deals": [
+   {
+    "apt": "동부센트레빌",
+    "manwon": 510000,
+    "text": "51억",
+    "pyeong": 37,
+    "amountManwon": 510000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2026.10.02",
+    "dateNum": 20261002,
+    "amountText": "51억"
+   },
    {
     "apt": "동부센트레빌",
     "manwon": 600000,
@@ -1383924,19 +1383482,6 @@
     "date": "2026.09.04",
     "dateNum": 20260904,
     "amountText": "60억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 640000,
-    "text": "64억",
-    "pyeong": 49,
-    "amountManwon": 640000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2026.07.30",
-    "dateNum": 20260730,
-    "amountText": "64억"
    },
    {
     "apt": "동부센트레빌",
@@ -1383976,58 +1383521,6 @@
     "date": "2026.05.08",
     "dateNum": 20260508,
     "amountText": "51억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 495000,
-    "text": "49.5억",
-    "pyeong": 37,
-    "amountManwon": 495000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2026.04.25",
-    "dateNum": 20260425,
-    "amountText": "49.5억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 568500,
-    "text": "56.8억",
-    "pyeong": 44,
-    "amountManwon": 568500,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2026.04.25",
-    "dateNum": 20260425,
-    "amountText": "56.8억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 637500,
-    "text": "63.8억",
-    "pyeong": 49,
-    "amountManwon": 637500,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2026.04.16",
-    "dateNum": 20260416,
-    "amountText": "63.8억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 570000,
-    "text": "57억",
-    "pyeong": 44,
-    "amountManwon": 570000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2026.04.08",
-    "dateNum": 20260408,
-    "amountText": "57억"
    },
    {
     "apt": "동부센트레빌",
@@ -1384080,19 +1383573,6 @@
     "date": "2026.01.15",
     "dateNum": 20260115,
     "amountText": "65억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 600000,
-    "text": "60억",
-    "pyeong": 44,
-    "amountManwon": 600000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2025.10.22",
-    "dateNum": 20251022,
-    "amountText": "60억"
    },
    {
     "apt": "동부센트레빌",
@@ -1384226,45 +1383706,6 @@
    },
    {
     "apt": "동부센트레빌",
-    "manwon": 578000,
-    "text": "57.8억",
-    "pyeong": 44,
-    "amountManwon": 578000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2025.03.21",
-    "dateNum": 20250321,
-    "amountText": "57.8억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 490000,
-    "text": "49억",
-    "pyeong": 37,
-    "amountManwon": 490000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2025.03.20",
-    "dateNum": 20250320,
-    "amountText": "49억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 582000,
-    "text": "58.2억",
-    "pyeong": 44,
-    "amountManwon": 582000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2025.03.14",
-    "dateNum": 20250314,
-    "amountText": "58.2억"
-   },
-   {
-    "apt": "동부센트레빌",
     "manwon": 546500,
     "text": "54.6억",
     "pyeong": 44,
@@ -1384288,6 +1383729,58 @@
     "date": "2025.02.21",
     "dateNum": 20250221,
     "amountText": "63억"
+   },
+   {
+    "apt": "동부센트레빌",
+    "manwon": 494000,
+    "text": "49.4억",
+    "pyeong": 37,
+    "amountManwon": 494000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2025.02.18",
+    "dateNum": 20250218,
+    "amountText": "49.4억"
+   },
+   {
+    "apt": "동부센트레빌",
+    "manwon": 530000,
+    "text": "53억",
+    "pyeong": 44,
+    "amountManwon": 530000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2025.02.09",
+    "dateNum": 20250209,
+    "amountText": "53억"
+   },
+   {
+    "apt": "동부센트레빌",
+    "manwon": 585000,
+    "text": "58.5억",
+    "pyeong": 49,
+    "amountManwon": 585000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2025.01.03",
+    "dateNum": 20250103,
+    "amountText": "58.5억"
+   },
+   {
+    "apt": "동부센트레빌",
+    "manwon": 530000,
+    "text": "53억",
+    "pyeong": 44,
+    "amountManwon": 530000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2025.01.03",
+    "dateNum": 20250103,
+    "amountText": "53억"
    },
    {
     "apt": "동부센트레빌",
@@ -1384577,45 +1384070,6 @@
    },
    {
     "apt": "동부센트레빌",
-    "manwon": 425000,
-    "text": "42.5억",
-    "pyeong": 37,
-    "amountManwon": 425000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2023.08.26",
-    "dateNum": 20230826,
-    "amountText": "42.5억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 503000,
-    "text": "50.3억",
-    "pyeong": 49,
-    "amountManwon": 503000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2023.08.26",
-    "dateNum": 20230826,
-    "amountText": "50.3억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 480000,
-    "text": "48억",
-    "pyeong": 44,
-    "amountManwon": 480000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2023.08.13",
-    "dateNum": 20230813,
-    "amountText": "48억"
-   },
-   {
-    "apt": "동부센트레빌",
     "manwon": 459000,
     "text": "45.9억",
     "pyeong": 44,
@@ -1384707,6 +1384161,32 @@
    },
    {
     "apt": "동부센트레빌",
+    "manwon": 418000,
+    "text": "41.8억",
+    "pyeong": 44,
+    "amountManwon": 418000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2023.04.22",
+    "dateNum": 20230422,
+    "amountText": "41.8억"
+   },
+   {
+    "apt": "동부센트레빌",
+    "manwon": 470000,
+    "text": "47억",
+    "pyeong": 49,
+    "amountManwon": 470000,
+    "roadNm": "선릉로",
+    "roadBon": "206",
+    "jibun": "670",
+    "date": "2023.03.22",
+    "dateNum": 20230322,
+    "amountText": "47억"
+   },
+   {
+    "apt": "동부센트레빌",
     "manwon": 440000,
     "text": "44억",
     "pyeong": 37,
@@ -1384756,35 +1384236,9 @@
     "date": "2022.01.07",
     "dateNum": 20220107,
     "amountText": "42.5억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 500000,
-    "text": "50억",
-    "pyeong": 49,
-    "amountManwon": 500000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2021.12.20",
-    "dateNum": 20211220,
-    "amountText": "50억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 500000,
-    "text": "50억",
-    "pyeong": 49,
-    "amountManwon": 500000,
-    "roadNm": "선릉로",
-    "roadBon": "206",
-    "jibun": "670",
-    "date": "2021.12.20",
-    "dateNum": 20211220,
-    "amountText": "50억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "도곡렉슬@37.4938,127.0511": {
   "val": {
@@ -1385897,19 +1385351,6 @@
    },
    {
     "apt": "삼성래미안",
-    "manwon": 300000,
-    "text": "30억",
-    "pyeong": 26,
-    "amountManwon": 300000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2026.04.04",
-    "dateNum": 20260404,
-    "amountText": "30억"
-   },
-   {
-    "apt": "삼성래미안",
     "manwon": 322000,
     "text": "32.2억",
     "pyeong": 26,
@@ -1385959,19 +1385400,6 @@
     "date": "2025.11.01",
     "dateNum": 20251101,
     "amountText": "28.5억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 279000,
-    "text": "27.9억",
-    "pyeong": 18,
-    "amountManwon": 279000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.10.24",
-    "dateNum": 20251024,
-    "amountText": "27.9억"
    },
    {
     "apt": "삼성래미안",
@@ -1386050,71 +1385478,6 @@
     "date": "2025.05.27",
     "dateNum": 20250527,
     "amountText": "35억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 229000,
-    "text": "22.9억",
-    "pyeong": 18,
-    "amountManwon": 229000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "22.9억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 320000,
-    "text": "32억",
-    "pyeong": 37,
-    "amountManwon": 320000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.03.13",
-    "dateNum": 20250313,
-    "amountText": "32억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 229000,
-    "text": "22.9억",
-    "pyeong": 18,
-    "amountManwon": 229000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.03.08",
-    "dateNum": 20250308,
-    "amountText": "22.9억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 310000,
-    "text": "31억",
-    "pyeong": 37,
-    "amountManwon": 310000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.03.08",
-    "dateNum": 20250308,
-    "amountText": "31억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 345000,
-    "text": "34.5억",
-    "pyeong": 37,
-    "amountManwon": 345000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2025.03.05",
-    "dateNum": 20250305,
-    "amountText": "34.5억"
    },
    {
     "apt": "삼성래미안",
@@ -1386443,45 +1385806,6 @@
    },
    {
     "apt": "삼성래미안",
-    "manwon": 220000,
-    "text": "22억",
-    "pyeong": 26,
-    "amountManwon": 220000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2023.08.23",
-    "dateNum": 20230823,
-    "amountText": "22억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 183000,
-    "text": "18.3억",
-    "pyeong": 18,
-    "amountManwon": 183000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2023.08.16",
-    "dateNum": 20230816,
-    "amountText": "18.3억"
-   },
-   {
-    "apt": "삼성래미안",
-    "manwon": 240000,
-    "text": "24억",
-    "pyeong": 26,
-    "amountManwon": 240000,
-    "roadNm": "남부순환로",
-    "roadBon": "2803",
-    "jibun": "91-5",
-    "date": "2023.08.02",
-    "dateNum": 20230802,
-    "amountText": "24억"
-   },
-   {
-    "apt": "삼성래미안",
     "manwon": 228000,
     "text": "22.8억",
     "pyeong": 26,
@@ -1386573,16 +1385897,42 @@
    },
    {
     "apt": "삼성래미안",
-    "manwon": 165000,
-    "text": "16.5억",
+    "manwon": 160000,
+    "text": "16억",
     "pyeong": 18,
-    "amountManwon": 165000,
+    "amountManwon": 160000,
     "roadNm": "남부순환로",
     "roadBon": "2803",
     "jibun": "91-5",
-    "date": "2022.11.29",
-    "dateNum": 20221129,
-    "amountText": "16.5억"
+    "date": "2023.02.25",
+    "dateNum": 20230225,
+    "amountText": "16억"
+   },
+   {
+    "apt": "삼성래미안",
+    "manwon": 202000,
+    "text": "20.2억",
+    "pyeong": 26,
+    "amountManwon": 202000,
+    "roadNm": "남부순환로",
+    "roadBon": "2803",
+    "jibun": "91-5",
+    "date": "2023.02.18",
+    "dateNum": 20230218,
+    "amountText": "20.2억"
+   },
+   {
+    "apt": "삼성래미안",
+    "manwon": 168000,
+    "text": "16.8억",
+    "pyeong": 18,
+    "amountManwon": 168000,
+    "roadNm": "남부순환로",
+    "roadBon": "2803",
+    "jibun": "91-5",
+    "date": "2023.02.13",
+    "dateNum": 20230213,
+    "amountText": "16.8억"
    },
    {
     "apt": "삼성래미안",
@@ -1386598,7 +1385948,7 @@
     "amountText": "24.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "역삼래미안@37.4975,127.05": {
   "val": {
@@ -1390448,11 +1389798,24 @@
  },
  "럭키(963)@37.4904,127.04": {
   "val": {
-   "amountText": "30억",
-   "pyeong": 38,
-   "date": "2026.09.09"
+   "amountText": "27.5억",
+   "pyeong": 26,
+   "date": "2026.11.07"
   },
   "deals": [
+   {
+    "apt": "럭키(963)",
+    "manwon": 275000,
+    "text": "27.5억",
+    "pyeong": 26,
+    "amountManwon": 275000,
+    "roadNm": "논현로",
+    "roadBon": "213",
+    "jibun": "963",
+    "date": "2026.11.07",
+    "dateNum": 20261107,
+    "amountText": "27.5억"
+   },
    {
     "apt": "럭키(963)",
     "manwon": 300000,
@@ -1390556,32 +1389919,6 @@
     "date": "2026.05.04",
     "dateNum": 20260504,
     "amountText": "26억"
-   },
-   {
-    "apt": "럭키(963)",
-    "manwon": 259500,
-    "text": "26억",
-    "pyeong": 26,
-    "amountManwon": 259500,
-    "roadNm": "논현로",
-    "roadBon": "213",
-    "jibun": "963",
-    "date": "2026.04.29",
-    "dateNum": 20260429,
-    "amountText": "26억"
-   },
-   {
-    "apt": "럭키(963)",
-    "manwon": 267000,
-    "text": "26.7억",
-    "pyeong": 26,
-    "amountManwon": 267000,
-    "roadNm": "논현로",
-    "roadBon": "213",
-    "jibun": "963",
-    "date": "2026.04.10",
-    "dateNum": 20260410,
-    "amountText": "26.7억"
    },
    {
     "apt": "럭키(963)",
@@ -1390845,29 +1390182,29 @@
    },
    {
     "apt": "럭키(963)",
-    "manwon": 200000,
-    "text": "20억",
-    "pyeong": 26,
-    "amountManwon": 200000,
+    "manwon": 250000,
+    "text": "25억",
+    "pyeong": 38,
+    "amountManwon": 250000,
     "roadNm": "논현로",
     "roadBon": "213",
     "jibun": "963",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "20억"
+    "date": "2025.02.28",
+    "dateNum": 20250228,
+    "amountText": "25억"
    },
    {
     "apt": "럭키(963)",
-    "manwon": 280000,
-    "text": "28억",
+    "manwon": 250000,
+    "text": "25억",
     "pyeong": 38,
-    "amountManwon": 280000,
+    "amountManwon": 250000,
     "roadNm": "논현로",
     "roadBon": "213",
     "jibun": "963",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "28억"
+    "date": "2025.02.23",
+    "dateNum": 20250223,
+    "amountText": "25억"
    },
    {
     "apt": "럭키(963)",
@@ -1391144,32 +1390481,6 @@
    },
    {
     "apt": "럭키(963)",
-    "manwon": 227000,
-    "text": "22.7억",
-    "pyeong": 38,
-    "amountManwon": 227000,
-    "roadNm": "논현로",
-    "roadBon": "213",
-    "jibun": "963",
-    "date": "2023.08.26",
-    "dateNum": 20230826,
-    "amountText": "22.7억"
-   },
-   {
-    "apt": "럭키(963)",
-    "manwon": 187000,
-    "text": "18.7억",
-    "pyeong": 26,
-    "amountManwon": 187000,
-    "roadNm": "논현로",
-    "roadBon": "213",
-    "jibun": "963",
-    "date": "2023.08.05",
-    "dateNum": 20230805,
-    "amountText": "18.7억"
-   },
-   {
-    "apt": "럭키(963)",
     "manwon": 225000,
     "text": "22.5억",
     "pyeong": 38,
@@ -1391287,6 +1390598,32 @@
    },
    {
     "apt": "럭키(963)",
+    "manwon": 180000,
+    "text": "18억",
+    "pyeong": 26,
+    "amountManwon": 180000,
+    "roadNm": "논현로",
+    "roadBon": "213",
+    "jibun": "963",
+    "date": "2023.03.16",
+    "dateNum": 20230316,
+    "amountText": "18억"
+   },
+   {
+    "apt": "럭키(963)",
+    "manwon": 185000,
+    "text": "18.5억",
+    "pyeong": 26,
+    "amountManwon": 185000,
+    "roadNm": "논현로",
+    "roadBon": "213",
+    "jibun": "963",
+    "date": "2023.01.12",
+    "dateNum": 20230112,
+    "amountText": "18.5억"
+   },
+   {
+    "apt": "럭키(963)",
     "manwon": 260000,
     "text": "26억",
     "pyeong": 38,
@@ -1391336,22 +1390673,9 @@
     "date": "2022.04.01",
     "dateNum": 20220401,
     "amountText": "22.5억"
-   },
-   {
-    "apt": "럭키(963)",
-    "manwon": 232000,
-    "text": "23.2억",
-    "pyeong": 26,
-    "amountManwon": 232000,
-    "roadNm": "논현로",
-    "roadBon": "213",
-    "jibun": "963",
-    "date": "2022.03.27",
-    "dateNum": 20220327,
-    "amountText": "23.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "디에이치자이개포@37.4909,127.0751": {
   "val": {
@@ -1392909,11 +1392233,24 @@
  },
  "개포자이프레지던스@37.4852,127.0715": {
   "val": {
-   "amountText": "35.5억",
-   "pyeong": 26,
-   "date": "2026.10.23"
+   "amountText": "28억",
+   "pyeong": 18,
+   "date": "2026.11.25"
   },
   "deals": [
+   {
+    "apt": "개포자이프레지던스",
+    "manwon": 280000,
+    "text": "28억",
+    "pyeong": 18,
+    "amountManwon": 280000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2026.11.25",
+    "dateNum": 20261125,
+    "amountText": "28억"
+   },
    {
     "apt": "개포자이프레지던스",
     "manwon": 355000,
@@ -1392978,58 +1392315,6 @@
     "date": "2026.08.08",
     "dateNum": 20260808,
     "amountText": "28억"
-   },
-   {
-    "apt": "개포자이프레지던스",
-    "manwon": 357000,
-    "text": "35.7억",
-    "pyeong": 24,
-    "amountManwon": 357000,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2026.07.23",
-    "dateNum": 20260723,
-    "amountText": "35.7억"
-   },
-   {
-    "apt": "개포자이프레지던스",
-    "manwon": 310500,
-    "text": "31억",
-    "pyeong": 18,
-    "amountManwon": 310500,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2026.07.19",
-    "dateNum": 20260719,
-    "amountText": "31억"
-   },
-   {
-    "apt": "개포자이프레지던스",
-    "manwon": 395000,
-    "text": "39.5억",
-    "pyeong": 26,
-    "amountManwon": 395000,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2026.07.18",
-    "dateNum": 20260718,
-    "amountText": "39.5억"
-   },
-   {
-    "apt": "개포자이프레지던스",
-    "manwon": 430000,
-    "text": "43억",
-    "pyeong": 33,
-    "amountManwon": 430000,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2026.07.11",
-    "dateNum": 20260711,
-    "amountText": "43억"
    },
    {
     "apt": "개포자이프레지던스",
@@ -1393124,6 +1392409,45 @@
    },
    {
     "apt": "개포자이프레지던스",
+    "manwon": 350000,
+    "text": "35억",
+    "pyeong": 24,
+    "amountManwon": 350000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2026.06.01",
+    "dateNum": 20260601,
+    "amountText": "35억"
+   },
+   {
+    "apt": "개포자이프레지던스",
+    "manwon": 342000,
+    "text": "34.2억",
+    "pyeong": 24,
+    "amountManwon": 342000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2026.05.29",
+    "dateNum": 20260529,
+    "amountText": "34.2억"
+   },
+   {
+    "apt": "개포자이프레지던스",
+    "manwon": 508000,
+    "text": "50.8억",
+    "pyeong": 40,
+    "amountManwon": 508000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2026.05.29",
+    "dateNum": 20260529,
+    "amountText": "50.8억"
+   },
+   {
+    "apt": "개포자이프레지던스",
     "manwon": 427000,
     "text": "42.7억",
     "pyeong": 26,
@@ -1393215,32 +1392539,6 @@
    },
    {
     "apt": "개포자이프레지던스",
-    "manwon": 370000,
-    "text": "37억",
-    "pyeong": 24,
-    "amountManwon": 370000,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2025.10.23",
-    "dateNum": 20251023,
-    "amountText": "37억"
-   },
-   {
-    "apt": "개포자이프레지던스",
-    "manwon": 398000,
-    "text": "39.8억",
-    "pyeong": 26,
-    "amountManwon": 398000,
-    "roadNm": "삼성로",
-    "roadBon": "14",
-    "jibun": "1284",
-    "date": "2025.10.13",
-    "dateNum": 20251013,
-    "amountText": "39.8억"
-   },
-   {
-    "apt": "개포자이프레지던스",
     "manwon": 355000,
     "text": "35.5억",
     "pyeong": 26,
@@ -1393329,6 +1392627,32 @@
     "date": "2025.09.02",
     "dateNum": 20250902,
     "amountText": "36.1억"
+   },
+   {
+    "apt": "개포자이프레지던스",
+    "manwon": 300000,
+    "text": "30억",
+    "pyeong": 18,
+    "amountManwon": 300000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2025.08.30",
+    "dateNum": 20250830,
+    "amountText": "30억"
+   },
+   {
+    "apt": "개포자이프레지던스",
+    "manwon": 355000,
+    "text": "35.5억",
+    "pyeong": 26,
+    "amountManwon": 355000,
+    "roadNm": "삼성로",
+    "roadBon": "14",
+    "jibun": "1284",
+    "date": "2025.08.04",
+    "dateNum": 20250804,
+    "amountText": "35.5억"
    },
    {
     "apt": "개포자이프레지던스",
@@ -1393474,15 +1392798,41 @@
     "amountText": "24.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "디에이치아너힐즈@37.4841,127.0674": {
   "val": {
-   "amountText": "34.8억",
+   "amountText": "34억",
    "pyeong": 26,
-   "date": "2026.10.13"
+   "date": "2026.11.16"
   },
   "deals": [
+   {
+    "apt": "디에이치아너힐즈",
+    "manwon": 340000,
+    "text": "34억",
+    "pyeong": 26,
+    "amountManwon": 340000,
+    "roadNm": "삼성로",
+    "roadBon": "11",
+    "jibun": "1281",
+    "date": "2026.11.16",
+    "dateNum": 20261116,
+    "amountText": "34억"
+   },
+   {
+    "apt": "디에이치아너힐즈",
+    "manwon": 360000,
+    "text": "36억",
+    "pyeong": 26,
+    "amountManwon": 360000,
+    "roadNm": "삼성로",
+    "roadBon": "11",
+    "jibun": "1281",
+    "date": "2026.10.24",
+    "dateNum": 20261024,
+    "amountText": "36억"
+   },
    {
     "apt": "디에이치아너힐즈",
     "manwon": 348000,
@@ -1393521,32 +1392871,6 @@
     "date": "2026.08.15",
     "dateNum": 20260815,
     "amountText": "35억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 615000,
-    "text": "61.5억",
-    "pyeong": 40,
-    "amountManwon": 615000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.07.31",
-    "dateNum": 20260731,
-    "amountText": "61.5억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 530000,
-    "text": "53억",
-    "pyeong": 32,
-    "amountManwon": 530000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.07.13",
-    "dateNum": 20260713,
-    "amountText": "53억"
    },
    {
     "apt": "디에이치아너힐즈",
@@ -1393589,84 +1392913,6 @@
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 347000,
-    "text": "34.7억",
-    "pyeong": 26,
-    "amountManwon": 347000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.30",
-    "dateNum": 20260430,
-    "amountText": "34.7억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 353500,
-    "text": "35.4억",
-    "pyeong": 26,
-    "amountManwon": 353500,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.29",
-    "dateNum": 20260429,
-    "amountText": "35.4억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 582500,
-    "text": "58.2억",
-    "pyeong": 40,
-    "amountManwon": 582500,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.20",
-    "dateNum": 20260420,
-    "amountText": "58.2억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 450000,
-    "text": "45억",
-    "pyeong": 32,
-    "amountManwon": 450000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.18",
-    "dateNum": 20260418,
-    "amountText": "45억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 355000,
-    "text": "35.5억",
-    "pyeong": 26,
-    "amountManwon": 355000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.06",
-    "dateNum": 20260406,
-    "amountText": "35.5억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 217000,
-    "text": "21.7억",
-    "pyeong": 15,
-    "amountManwon": 217000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2026.04.03",
-    "dateNum": 20260403,
-    "amountText": "21.7억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
     "manwon": 500000,
     "text": "50억",
     "pyeong": 32,
@@ -1393703,32 +1392949,6 @@
     "date": "2025.12.16",
     "dateNum": 20251216,
     "amountText": "39억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 360000,
-    "text": "36억",
-    "pyeong": 23,
-    "amountManwon": 360000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2025.10.31",
-    "dateNum": 20251031,
-    "amountText": "36억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 315000,
-    "text": "31.5억",
-    "pyeong": 18,
-    "amountManwon": 315000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2025.10.01",
-    "dateNum": 20251001,
-    "amountText": "31.5억"
    },
    {
     "apt": "디에이치아너힐즈",
@@ -1393875,29 +1393095,55 @@
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 273000,
-    "text": "27.3억",
+    "manwon": 260000,
+    "text": "26억",
     "pyeong": 18,
-    "amountManwon": 273000,
+    "amountManwon": 260000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2025.03.23",
-    "dateNum": 20250323,
-    "amountText": "27.3억"
+    "date": "2025.02.25",
+    "dateNum": 20250225,
+    "amountText": "26억"
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 267000,
-    "text": "26.7억",
-    "pyeong": 18,
-    "amountManwon": 267000,
+    "manwon": 306000,
+    "text": "30.6억",
+    "pyeong": 23,
+    "amountManwon": 306000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2025.03.23",
-    "dateNum": 20250323,
-    "amountText": "26.7억"
+    "date": "2025.02.22",
+    "dateNum": 20250222,
+    "amountText": "30.6억"
+   },
+   {
+    "apt": "디에이치아너힐즈",
+    "manwon": 317500,
+    "text": "31.8억",
+    "pyeong": 26,
+    "amountManwon": 317500,
+    "roadNm": "삼성로",
+    "roadBon": "11",
+    "jibun": "1281",
+    "date": "2025.02.22",
+    "dateNum": 20250222,
+    "amountText": "31.8억"
+   },
+   {
+    "apt": "디에이치아너힐즈",
+    "manwon": 331000,
+    "text": "33.1억",
+    "pyeong": 26,
+    "amountManwon": 331000,
+    "roadNm": "삼성로",
+    "roadBon": "11",
+    "jibun": "1281",
+    "date": "2025.02.18",
+    "dateNum": 20250218,
+    "amountText": "33.1억"
    },
    {
     "apt": "디에이치아너힐즈",
@@ -1394239,81 +1393485,81 @@
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 218000,
-    "text": "21.8억",
+    "manwon": 205500,
+    "text": "20.6억",
     "pyeong": 18,
-    "amountManwon": 218000,
+    "amountManwon": 205500,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2023.08.27",
-    "dateNum": 20230827,
-    "amountText": "21.8억"
+    "date": "2023.07.28",
+    "dateNum": 20230728,
+    "amountText": "20.6억"
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 420000,
-    "text": "42억",
-    "pyeong": 32,
-    "amountManwon": 420000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2023.08.23",
-    "dateNum": 20230823,
-    "amountText": "42억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 213000,
-    "text": "21.3억",
+    "manwon": 214000,
+    "text": "21.4억",
     "pyeong": 18,
-    "amountManwon": 213000,
+    "amountManwon": 214000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2023.08.19",
-    "dateNum": 20230819,
-    "amountText": "21.3억"
+    "date": "2023.07.26",
+    "dateNum": 20230726,
+    "amountText": "21.4억"
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 213000,
-    "text": "21.3억",
+    "manwon": 203000,
+    "text": "20.3억",
     "pyeong": 18,
-    "amountManwon": 213000,
+    "amountManwon": 203000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2023.08.19",
-    "dateNum": 20230819,
-    "amountText": "21.3억"
+    "date": "2023.07.21",
+    "dateNum": 20230721,
+    "amountText": "20.3억"
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 291000,
-    "text": "29.1억",
+    "manwon": 280000,
+    "text": "28억",
     "pyeong": 26,
-    "amountManwon": 291000,
+    "amountManwon": 280000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2023.08.14",
-    "dateNum": 20230814,
-    "amountText": "29.1억"
+    "date": "2023.07.10",
+    "dateNum": 20230710,
+    "amountText": "28억"
    },
    {
     "apt": "디에이치아너힐즈",
-    "manwon": 302500,
-    "text": "30.2억",
-    "pyeong": 26,
-    "amountManwon": 302500,
+    "manwon": 205000,
+    "text": "20.5억",
+    "pyeong": 18,
+    "amountManwon": 205000,
     "roadNm": "삼성로",
     "roadBon": "11",
     "jibun": "1281",
-    "date": "2023.08.01",
-    "dateNum": 20230801,
-    "amountText": "30.2억"
+    "date": "2023.06.27",
+    "dateNum": 20230627,
+    "amountText": "20.5억"
+   },
+   {
+    "apt": "디에이치아너힐즈",
+    "manwon": 205000,
+    "text": "20.5억",
+    "pyeong": 18,
+    "amountManwon": 205000,
+    "roadNm": "삼성로",
+    "roadBon": "11",
+    "jibun": "1281",
+    "date": "2023.06.27",
+    "dateNum": 20230627,
+    "amountText": "20.5억"
    },
    {
     "apt": "디에이치아너힐즈",
@@ -1394327,19 +1393573,6 @@
     "date": "2022.12.22",
     "dateNum": 20221222,
     "amountText": "22억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 250000,
-    "text": "25억",
-    "pyeong": 26,
-    "amountManwon": 250000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2022.11.26",
-    "dateNum": 20221126,
-    "amountText": "25억"
    },
    {
     "apt": "디에이치아너힐즈",
@@ -1394405,22 +1393638,9 @@
     "date": "2022.02.22",
     "dateNum": 20220222,
     "amountText": "59억"
-   },
-   {
-    "apt": "디에이치아너힐즈",
-    "manwon": 235000,
-    "text": "23.5억",
-    "pyeong": 18,
-    "amountManwon": 235000,
-    "roadNm": "삼성로",
-    "roadBon": "11",
-    "jibun": "1281",
-    "date": "2021.12.24",
-    "dateNum": 20211224,
-    "amountText": "23.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "래미안블레스티지@37.4813,127.064": {
   "val": {
@@ -1396567,32 +1395787,6 @@
    },
    {
     "apt": "샘터마을",
-    "manwon": 310000,
-    "text": "31억",
-    "pyeong": 41,
-    "amountManwon": 310000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2026.04.23",
-    "dateNum": 20260423,
-    "amountText": "31억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 320000,
-    "text": "32억",
-    "pyeong": 41,
-    "amountManwon": 320000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2026.04.14",
-    "dateNum": 20260414,
-    "amountText": "32억"
-   },
-   {
-    "apt": "샘터마을",
     "manwon": 270000,
     "text": "27억",
     "pyeong": 31,
@@ -1396668,71 +1395862,6 @@
     "date": "2025.05.24",
     "dateNum": 20250524,
     "amountText": "29억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 240000,
-    "text": "24억",
-    "pyeong": 31,
-    "amountManwon": 240000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "24억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 289000,
-    "text": "28.9억",
-    "pyeong": 41,
-    "amountManwon": 289000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2025.03.14",
-    "dateNum": 20250314,
-    "amountText": "28.9억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 250000,
-    "text": "25억",
-    "pyeong": 31,
-    "amountManwon": 250000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2025.03.08",
-    "dateNum": 20250308,
-    "amountText": "25억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 279000,
-    "text": "27.9억",
-    "pyeong": 41,
-    "amountManwon": 279000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2025.03.07",
-    "dateNum": 20250307,
-    "amountText": "27.9억"
-   },
-   {
-    "apt": "샘터마을",
-    "manwon": 235000,
-    "text": "23.5억",
-    "pyeong": 31,
-    "amountManwon": 235000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2025.03.01",
-    "dateNum": 20250301,
-    "amountText": "23.5억"
    },
    {
     "apt": "샘터마을",
@@ -1397022,19 +1396151,6 @@
    },
    {
     "apt": "샘터마을",
-    "manwon": 219000,
-    "text": "21.9억",
-    "pyeong": 31,
-    "amountManwon": 219000,
-    "roadNm": "일원로",
-    "roadBon": "120",
-    "jibun": "718",
-    "date": "2023.08.10",
-    "dateNum": 20230810,
-    "amountText": "21.9억"
-   },
-   {
-    "apt": "샘터마을",
     "manwon": 250000,
     "text": "25억",
     "pyeong": 41,
@@ -1397190,7 +1396306,7 @@
     "amountText": "26.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "목련타운@37.4847,127.0858": {
   "val": {
@@ -1397237,19 +1396353,6 @@
     "date": "2026.08.29",
     "dateNum": 20260829,
     "amountText": "31.5억"
-   },
-   {
-    "apt": "목련타운",
-    "manwon": 300000,
-    "text": "30억",
-    "pyeong": 41,
-    "amountManwon": 300000,
-    "roadNm": "광평로19길",
-    "roadBon": "15",
-    "jibun": "716",
-    "date": "2026.07.10",
-    "dateNum": 20260710,
-    "amountText": "30억"
    },
    {
     "apt": "목련타운",
@@ -1397721,32 +1396824,6 @@
    },
    {
     "apt": "목련타운",
-    "manwon": 220000,
-    "text": "22억",
-    "pyeong": 30,
-    "amountManwon": 220000,
-    "roadNm": "광평로19길",
-    "roadBon": "15",
-    "jibun": "716",
-    "date": "2023.08.15",
-    "dateNum": 20230815,
-    "amountText": "22억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 140000,
-    "text": "14억",
-    "pyeong": 26,
-    "amountManwon": 140000,
-    "roadNm": "선릉로",
-    "roadBon": "423",
-    "jibun": "716",
-    "date": "2023.08.14",
-    "dateNum": 20230814,
-    "amountText": "14억"
-   },
-   {
-    "apt": "목련타운",
     "manwon": 250000,
     "text": "25억",
     "pyeong": 41,
@@ -1397890,6 +1396967,32 @@
    },
    {
     "apt": "목련타운",
+    "manwon": 195000,
+    "text": "19.5억",
+    "pyeong": 30,
+    "amountManwon": 195000,
+    "roadNm": "광평로19길",
+    "roadBon": "15",
+    "jibun": "716",
+    "date": "2023.03.30",
+    "dateNum": 20230330,
+    "amountText": "19.5억"
+   },
+   {
+    "apt": "목련타운",
+    "manwon": 239000,
+    "text": "23.9억",
+    "pyeong": 41,
+    "amountManwon": 239000,
+    "roadNm": "광평로19길",
+    "roadBon": "15",
+    "jibun": "716",
+    "date": "2023.03.04",
+    "dateNum": 20230304,
+    "amountText": "23.9억"
+   },
+   {
+    "apt": "목련타운",
     "manwon": 227000,
     "text": "22.7억",
     "pyeong": 41,
@@ -1397926,35 +1397029,9 @@
     "date": "2022.08.31",
     "dateNum": 20220831,
     "amountText": "24.5억"
-   },
-   {
-    "apt": "목련타운",
-    "manwon": 253000,
-    "text": "25.3억",
-    "pyeong": 30,
-    "amountManwon": 253000,
-    "roadNm": "광평로19길",
-    "roadBon": "15",
-    "jibun": "716",
-    "date": "2022.03.30",
-    "dateNum": 20220330,
-    "amountText": "25.3억"
-   },
-   {
-    "apt": "동부센트레빌",
-    "manwon": 197000,
-    "text": "19.7억",
-    "pyeong": 18,
-    "amountManwon": 197000,
-    "roadNm": "선릉로",
-    "roadBon": "423",
-    "jibun": "716",
-    "date": "2021.12.04",
-    "dateNum": 20211204,
-    "amountText": "19.7억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "가람@37.4824,127.0854": {
   "val": {
@@ -1397975,19 +1397052,6 @@
     "date": "2026.09.19",
     "dateNum": 20260919,
     "amountText": "30.5억"
-   },
-   {
-    "apt": "가람",
-    "manwon": 230000,
-    "text": "23억",
-    "pyeong": 23,
-    "amountManwon": 230000,
-    "roadNm": "일원로",
-    "roadBon": "127",
-    "jibun": "735",
-    "date": "2026.07.09",
-    "dateNum": 20260709,
-    "amountText": "23억"
    },
    {
     "apt": "가람",
@@ -1398053,32 +1397117,6 @@
     "date": "2025.06.24",
     "dateNum": 20250624,
     "amountText": "25.4억"
-   },
-   {
-    "apt": "가람",
-    "manwon": 278000,
-    "text": "27.8억",
-    "pyeong": 26,
-    "amountManwon": 278000,
-    "roadNm": "일원로",
-    "roadBon": "127",
-    "jibun": "735",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "27.8억"
-   },
-   {
-    "apt": "가람",
-    "manwon": 238000,
-    "text": "23.8억",
-    "pyeong": 23,
-    "amountManwon": 238000,
-    "roadNm": "일원로",
-    "roadBon": "127",
-    "jibun": "735",
-    "date": "2025.03.04",
-    "dateNum": 20250304,
-    "amountText": "23.8억"
    },
    {
     "apt": "가람",
@@ -1398183,19 +1397221,6 @@
     "date": "2023.10.23",
     "dateNum": 20231023,
     "amountText": "22.8억"
-   },
-   {
-    "apt": "가람",
-    "manwon": 227000,
-    "text": "22.7억",
-    "pyeong": 26,
-    "amountManwon": 227000,
-    "roadNm": "일원로",
-    "roadBon": "127",
-    "jibun": "735",
-    "date": "2023.08.08",
-    "dateNum": 20230808,
-    "amountText": "22.7억"
    },
    {
     "apt": "가람",
@@ -1398352,22 +1397377,9 @@
     "date": "2022.05.26",
     "dateNum": 20220526,
     "amountText": "23억"
-   },
-   {
-    "apt": "가람",
-    "manwon": 220000,
-    "text": "22억",
-    "pyeong": 26,
-    "amountManwon": 220000,
-    "roadNm": "일원로",
-    "roadBon": "127",
-    "jibun": "735",
-    "date": "2022.03.25",
-    "dateNum": 20220325,
-    "amountText": "22억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "상록수(2)@37.4818,127.0822": {
   "val": {
@@ -1398404,45 +1397416,6 @@
    },
    {
     "apt": "상록수",
-    "manwon": 265000,
-    "text": "26.5억",
-    "pyeong": 23,
-    "amountManwon": 265000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2026.04.30",
-    "dateNum": 20260430,
-    "amountText": "26.5억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 215000,
-    "text": "21.5억",
-    "pyeong": 23,
-    "amountManwon": 215000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2026.04.27",
-    "dateNum": 20260427,
-    "amountText": "21.5억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 275000,
-    "text": "27.5억",
-    "pyeong": 23,
-    "amountManwon": 275000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2026.04.21",
-    "dateNum": 20260421,
-    "amountText": "27.5억"
-   },
-   {
-    "apt": "상록수",
     "manwon": 325000,
     "text": "32.5억",
     "pyeong": 26,
@@ -1398466,32 +1397439,6 @@
     "date": "2025.11.11",
     "dateNum": 20251111,
     "amountText": "26.5억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 278000,
-    "text": "27.8억",
-    "pyeong": 23,
-    "amountManwon": 278000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "27.8억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 278000,
-    "text": "27.8억",
-    "pyeong": 23,
-    "amountManwon": 278000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "27.8억"
    },
    {
     "apt": "상록수",
@@ -1398560,107 +1397507,107 @@
    },
    {
     "apt": "상록수",
-    "manwon": 232000,
-    "text": "23.2억",
+    "manwon": 225000,
+    "text": "22.5억",
     "pyeong": 23,
-    "amountManwon": 232000,
+    "amountManwon": 225000,
     "roadNm": "광평로10길",
     "roadBon": "15",
     "jibun": "734",
-    "date": "2025.03.23",
-    "dateNum": 20250323,
-    "amountText": "23.2억"
+    "date": "2025.02.20",
+    "dateNum": 20250220,
+    "amountText": "22.5억"
    },
    {
     "apt": "상록수",
-    "manwon": 232000,
-    "text": "23.2억",
+    "manwon": 220000,
+    "text": "22억",
     "pyeong": 23,
-    "amountManwon": 232000,
+    "amountManwon": 220000,
     "roadNm": "광평로10길",
     "roadBon": "15",
     "jibun": "734",
-    "date": "2025.03.23",
-    "dateNum": 20250323,
-    "amountText": "23.2억"
+    "date": "2025.02.17",
+    "dateNum": 20250217,
+    "amountText": "22억"
    },
    {
     "apt": "상록수",
-    "manwon": 190000,
-    "text": "19억",
-    "pyeong": 23,
-    "amountManwon": 190000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2025.03.17",
-    "dateNum": 20250317,
-    "amountText": "19억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 242000,
-    "text": "24.2억",
-    "pyeong": 23,
-    "amountManwon": 242000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2025.03.15",
-    "dateNum": 20250315,
-    "amountText": "24.2억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 248000,
-    "text": "24.8억",
-    "pyeong": 23,
-    "amountManwon": 248000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2025.03.15",
-    "dateNum": 20250315,
-    "amountText": "24.8억"
-   },
-   {
-    "apt": "상록수",
-    "manwon": 175000,
-    "text": "17.5억",
+    "manwon": 238500,
+    "text": "23.8억",
     "pyeong": 26,
-    "amountManwon": 175000,
+    "amountManwon": 238500,
     "roadNm": "광평로10길",
     "roadBon": "15",
     "jibun": "734",
-    "date": "2025.03.12",
-    "dateNum": 20250312,
-    "amountText": "17.5억"
+    "date": "2025.02.15",
+    "dateNum": 20250215,
+    "amountText": "23.8억"
    },
    {
     "apt": "상록수",
-    "manwon": 175000,
-    "text": "17.5억",
+    "manwon": 250000,
+    "text": "25억",
     "pyeong": 26,
-    "amountManwon": 175000,
+    "amountManwon": 250000,
     "roadNm": "광평로10길",
     "roadBon": "15",
     "jibun": "734",
-    "date": "2025.03.12",
-    "dateNum": 20250312,
-    "amountText": "17.5억"
+    "date": "2025.02.14",
+    "dateNum": 20250214,
+    "amountText": "25억"
    },
    {
     "apt": "상록수",
-    "manwon": 242000,
-    "text": "24.2억",
+    "manwon": 238000,
+    "text": "23.8억",
     "pyeong": 26,
-    "amountManwon": 242000,
+    "amountManwon": 238000,
     "roadNm": "광평로10길",
     "roadBon": "15",
     "jibun": "734",
-    "date": "2025.03.05",
-    "dateNum": 20250305,
-    "amountText": "24.2억"
+    "date": "2025.02.10",
+    "dateNum": 20250210,
+    "amountText": "23.8억"
+   },
+   {
+    "apt": "상록수",
+    "manwon": 239500,
+    "text": "24억",
+    "pyeong": 26,
+    "amountManwon": 239500,
+    "roadNm": "광평로10길",
+    "roadBon": "15",
+    "jibun": "734",
+    "date": "2025.02.06",
+    "dateNum": 20250206,
+    "amountText": "24억"
+   },
+   {
+    "apt": "상록수",
+    "manwon": 238000,
+    "text": "23.8억",
+    "pyeong": 26,
+    "amountManwon": 238000,
+    "roadNm": "광평로10길",
+    "roadBon": "15",
+    "jibun": "734",
+    "date": "2025.01.22",
+    "dateNum": 20250122,
+    "amountText": "23.8억"
+   },
+   {
+    "apt": "상록수",
+    "manwon": 212000,
+    "text": "21.2억",
+    "pyeong": 23,
+    "amountManwon": 212000,
+    "roadNm": "광평로10길",
+    "roadBon": "15",
+    "jibun": "734",
+    "date": "2025.01.13",
+    "dateNum": 20250113,
+    "amountText": "21.2억"
    },
    {
     "apt": "상록수",
@@ -1398911,19 +1397858,6 @@
    },
    {
     "apt": "상록수",
-    "manwon": 229000,
-    "text": "22.9억",
-    "pyeong": 26,
-    "amountManwon": 229000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2023.08.26",
-    "dateNum": 20230826,
-    "amountText": "22.9억"
-   },
-   {
-    "apt": "상록수",
     "manwon": 189500,
     "text": "19억",
     "pyeong": 23,
@@ -1399054,19 +1397988,6 @@
    },
    {
     "apt": "상록수",
-    "manwon": 160000,
-    "text": "16억",
-    "pyeong": 23,
-    "amountManwon": 160000,
-    "roadNm": "광평로10길",
-    "roadBon": "15",
-    "jibun": "734",
-    "date": "2022.11.09",
-    "dateNum": 20221109,
-    "amountText": "16억"
-   },
-   {
-    "apt": "상록수",
     "manwon": 189000,
     "text": "18.9억",
     "pyeong": 23,
@@ -1399079,27 +1398000,27 @@
     "amountText": "18.9억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "한솔마을@37.482,127.079": {
   "val": {
-   "amountText": "26억",
-   "pyeong": 19,
-   "date": "2026.07.06"
+   "amountText": "26.5억",
+   "pyeong": 26,
+   "date": "2026.11.21"
   },
   "deals": [
    {
     "apt": "한솔마을",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 19,
-    "amountManwon": 260000,
+    "manwon": 265000,
+    "text": "26.5억",
+    "pyeong": 26,
+    "amountManwon": 265000,
     "roadNm": "광평로10길",
     "roadBon": "6",
     "jibun": "731",
-    "date": "2026.07.06",
-    "dateNum": 20260706,
-    "amountText": "26억"
+    "date": "2026.11.21",
+    "dateNum": 20261121,
+    "amountText": "26.5억"
    },
    {
     "apt": "한솔마을",
@@ -1399181,19 +1398102,6 @@
    },
    {
     "apt": "한솔마을",
-    "manwon": 270000,
-    "text": "27억",
-    "pyeong": 26,
-    "amountManwon": 270000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2026.04.24",
-    "dateNum": 20260424,
-    "amountText": "27억"
-   },
-   {
-    "apt": "한솔마을",
     "manwon": 269000,
     "text": "26.9억",
     "pyeong": 19,
@@ -1399230,58 +1398138,6 @@
     "date": "2026.01.09",
     "dateNum": 20260109,
     "amountText": "32억"
-   },
-   {
-    "apt": "한솔마을",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 19,
-    "amountManwon": 260000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2025.10.30",
-    "dateNum": 20251030,
-    "amountText": "26억"
-   },
-   {
-    "apt": "한솔마을",
-    "manwon": 253000,
-    "text": "25.3억",
-    "pyeong": 19,
-    "amountManwon": 253000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2025.10.26",
-    "dateNum": 20251026,
-    "amountText": "25.3억"
-   },
-   {
-    "apt": "한솔마을",
-    "manwon": 253000,
-    "text": "25.3억",
-    "pyeong": 19,
-    "amountManwon": 253000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2025.10.26",
-    "dateNum": 20251026,
-    "amountText": "25.3억"
-   },
-   {
-    "apt": "한솔마을",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 19,
-    "amountManwon": 260000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2025.10.25",
-    "dateNum": 20251025,
-    "amountText": "26억"
    },
    {
     "apt": "한솔마을",
@@ -1399376,68 +1398232,55 @@
    },
    {
     "apt": "한솔마을",
-    "manwon": 198600,
-    "text": "19.9억",
+    "manwon": 200000,
+    "text": "20억",
     "pyeong": 26,
-    "amountManwon": 198600,
+    "amountManwon": 200000,
     "roadNm": "광평로10길",
     "roadBon": "6",
     "jibun": "731",
-    "date": "2025.03.23",
-    "dateNum": 20250323,
-    "amountText": "19.9억"
+    "date": "2025.02.28",
+    "dateNum": 20250228,
+    "amountText": "20억"
    },
    {
     "apt": "한솔마을",
-    "manwon": 170000,
-    "text": "17억",
+    "manwon": 228500,
+    "text": "22.8억",
     "pyeong": 26,
-    "amountManwon": 170000,
+    "amountManwon": 228500,
     "roadNm": "광평로10길",
     "roadBon": "6",
     "jibun": "731",
-    "date": "2025.03.21",
-    "dateNum": 20250321,
-    "amountText": "17억"
+    "date": "2025.02.22",
+    "dateNum": 20250222,
+    "amountText": "22.8억"
    },
    {
     "apt": "한솔마을",
-    "manwon": 170000,
-    "text": "17억",
+    "manwon": 234000,
+    "text": "23.4억",
     "pyeong": 26,
-    "amountManwon": 170000,
+    "amountManwon": 234000,
     "roadNm": "광평로10길",
     "roadBon": "6",
     "jibun": "731",
-    "date": "2025.03.21",
-    "dateNum": 20250321,
-    "amountText": "17억"
+    "date": "2025.02.17",
+    "dateNum": 20250217,
+    "amountText": "23.4억"
    },
    {
     "apt": "한솔마을",
-    "manwon": 140000,
-    "text": "14억",
-    "pyeong": 19,
-    "amountManwon": 140000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2025.03.20",
-    "dateNum": 20250320,
-    "amountText": "14억"
-   },
-   {
-    "apt": "한솔마을",
-    "manwon": 250000,
-    "text": "25억",
+    "manwon": 235000,
+    "text": "23.5억",
     "pyeong": 26,
-    "amountManwon": 250000,
+    "amountManwon": 235000,
     "roadNm": "광평로10길",
     "roadBon": "6",
     "jibun": "731",
-    "date": "2025.03.16",
-    "dateNum": 20250316,
-    "amountText": "25억"
+    "date": "2025.02.16",
+    "dateNum": 20250216,
+    "amountText": "23.5억"
    },
    {
     "apt": "한솔마을",
@@ -1399597,19 +1398440,6 @@
    },
    {
     "apt": "한솔마을",
-    "manwon": 197500,
-    "text": "19.8억",
-    "pyeong": 26,
-    "amountManwon": 197500,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2023.08.19",
-    "dateNum": 20230819,
-    "amountText": "19.8억"
-   },
-   {
-    "apt": "한솔마을",
     "manwon": 200000,
     "text": "20억",
     "pyeong": 26,
@@ -1399727,19 +1398557,6 @@
    },
    {
     "apt": "한솔마을",
-    "manwon": 178000,
-    "text": "17.8억",
-    "pyeong": 19,
-    "amountManwon": 178000,
-    "roadNm": "광평로10길",
-    "roadBon": "6",
-    "jibun": "731",
-    "date": "2022.03.31",
-    "dateNum": 20220331,
-    "amountText": "17.8억"
-   },
-   {
-    "apt": "한솔마을",
     "manwon": 182000,
     "text": "18.2억",
     "pyeong": 26,
@@ -1399752,7 +1398569,7 @@
     "amountText": "18.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "삼성@37.4849,127.0907": {
   "val": {
@@ -1399773,6 +1398590,19 @@
     "date": "2026.11.13",
     "dateNum": 20261113,
     "amountText": "19억"
+   },
+   {
+    "apt": "삼성",
+    "manwon": 249900,
+    "text": "25억",
+    "pyeong": 26,
+    "amountManwon": 249900,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2026.10.30",
+    "dateNum": 20261030,
+    "amountText": "25억"
    },
    {
     "apt": "삼성",
@@ -1399812,32 +1398642,6 @@
     "date": "2026.09.15",
     "dateNum": 20260915,
     "amountText": "25억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 257000,
-    "text": "25.7억",
-    "pyeong": 26,
-    "amountManwon": 257000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2026.07.15",
-    "dateNum": 20260715,
-    "amountText": "25.7억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 26,
-    "amountManwon": 260000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2026.07.13",
-    "dateNum": 20260713,
-    "amountText": "26억"
    },
    {
     "apt": "삼성",
@@ -1399971,19 +1398775,6 @@
    },
    {
     "apt": "삼성",
-    "manwon": 211500,
-    "text": "21.2억",
-    "pyeong": 18,
-    "amountManwon": 211500,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.10.29",
-    "dateNum": 20251029,
-    "amountText": "21.2억"
-   },
-   {
-    "apt": "삼성",
     "manwon": 238200,
     "text": "23.8억",
     "pyeong": 26,
@@ -1400036,6 +1398827,58 @@
    },
    {
     "apt": "삼성",
+    "manwon": 202000,
+    "text": "20.2억",
+    "pyeong": 26,
+    "amountManwon": 202000,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2025.02.28",
+    "dateNum": 20250228,
+    "amountText": "20.2억"
+   },
+   {
+    "apt": "삼성",
+    "manwon": 199500,
+    "text": "20억",
+    "pyeong": 26,
+    "amountManwon": 199500,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2025.02.22",
+    "dateNum": 20250222,
+    "amountText": "20억"
+   },
+   {
+    "apt": "삼성",
+    "manwon": 210000,
+    "text": "21억",
+    "pyeong": 26,
+    "amountManwon": 210000,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2025.02.22",
+    "dateNum": 20250222,
+    "amountText": "21억"
+   },
+   {
+    "apt": "삼성",
+    "manwon": 200000,
+    "text": "20억",
+    "pyeong": 26,
+    "amountManwon": 200000,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2025.02.15",
+    "dateNum": 20250215,
+    "amountText": "20억"
+   },
+   {
+    "apt": "삼성",
     "manwon": 203000,
     "text": "20.3억",
     "pyeong": 26,
@@ -1400043,87 +1398886,9 @@
     "roadNm": "광평로31길",
     "roadBon": "27",
     "jibun": "747",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
+    "date": "2025.02.08",
+    "dateNum": 20250208,
     "amountText": "20.3억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 211500,
-    "text": "21.2억",
-    "pyeong": 26,
-    "amountManwon": 211500,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "21.2억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 219000,
-    "text": "21.9억",
-    "pyeong": 26,
-    "amountManwon": 219000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "21.9억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 225000,
-    "text": "22.5억",
-    "pyeong": 26,
-    "amountManwon": 225000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.18",
-    "dateNum": 20250318,
-    "amountText": "22.5억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 184500,
-    "text": "18.4억",
-    "pyeong": 18,
-    "amountManwon": 184500,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.18",
-    "dateNum": 20250318,
-    "amountText": "18.4억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 225000,
-    "text": "22.5억",
-    "pyeong": 26,
-    "amountManwon": 225000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.18",
-    "dateNum": 20250318,
-    "amountText": "22.5억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 184500,
-    "text": "18.4억",
-    "pyeong": 18,
-    "amountManwon": 184500,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2025.03.18",
-    "dateNum": 20250318,
-    "amountText": "18.4억"
    },
    {
     "apt": "삼성",
@@ -1400374,32 +1399139,6 @@
    },
    {
     "apt": "삼성",
-    "manwon": 169000,
-    "text": "16.9억",
-    "pyeong": 26,
-    "amountManwon": 169000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2023.08.20",
-    "dateNum": 20230820,
-    "amountText": "16.9억"
-   },
-   {
-    "apt": "삼성",
-    "manwon": 175000,
-    "text": "17.5억",
-    "pyeong": 26,
-    "amountManwon": 175000,
-    "roadNm": "광평로31길",
-    "roadBon": "27",
-    "jibun": "747",
-    "date": "2023.08.09",
-    "dateNum": 20230809,
-    "amountText": "17.5억"
-   },
-   {
-    "apt": "삼성",
     "manwon": 174000,
     "text": "17.4억",
     "pyeong": 26,
@@ -1400543,6 +1399282,32 @@
    },
    {
     "apt": "삼성",
+    "manwon": 161500,
+    "text": "16.2억",
+    "pyeong": 26,
+    "amountManwon": 161500,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2023.03.18",
+    "dateNum": 20230318,
+    "amountText": "16.2억"
+   },
+   {
+    "apt": "삼성",
+    "manwon": 162000,
+    "text": "16.2억",
+    "pyeong": 26,
+    "amountManwon": 162000,
+    "roadNm": "광평로31길",
+    "roadBon": "27",
+    "jibun": "747",
+    "date": "2023.02.04",
+    "dateNum": 20230204,
+    "amountText": "16.2억"
+   },
+   {
+    "apt": "삼성",
     "manwon": 195000,
     "text": "19.5억",
     "pyeong": 26,
@@ -1400568,15 +1399333,54 @@
     "amountText": "17.2억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "강남더샵포레스트@37.4813,127.095": {
   "val": {
-   "amountText": "34억",
+   "amountText": "34.2억",
    "pyeong": 38,
-   "date": "2026.10.15"
+   "date": "2026.11.25"
   },
   "deals": [
+   {
+    "apt": "강남 더샵 포레스트",
+    "manwon": 342000,
+    "text": "34.2억",
+    "pyeong": 38,
+    "amountManwon": 342000,
+    "roadNm": "광평로34길",
+    "roadBon": "35",
+    "jibun": "799",
+    "date": "2026.11.25",
+    "dateNum": 20261125,
+    "amountText": "34.2억"
+   },
+   {
+    "apt": "강남 더샵 포레스트",
+    "manwon": 350000,
+    "text": "35억",
+    "pyeong": 44,
+    "amountManwon": 350000,
+    "roadNm": "광평로34길",
+    "roadBon": "35",
+    "jibun": "799",
+    "date": "2026.11.04",
+    "dateNum": 20261104,
+    "amountText": "35억"
+   },
+   {
+    "apt": "강남 더샵 포레스트",
+    "manwon": 273000,
+    "text": "27.3억",
+    "pyeong": 35,
+    "amountManwon": 273000,
+    "roadNm": "광평로34길",
+    "roadBon": "35",
+    "jibun": "799",
+    "date": "2026.10.30",
+    "dateNum": 20261030,
+    "amountText": "27.3억"
+   },
    {
     "apt": "강남 더샵 포레스트",
     "manwon": 340000,
@@ -1400683,45 +1399487,6 @@
    },
    {
     "apt": "강남 더샵 포레스트",
-    "manwon": 295000,
-    "text": "29.5억",
-    "pyeong": 38,
-    "amountManwon": 295000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2025.10.31",
-    "dateNum": 20251031,
-    "amountText": "29.5억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
-    "manwon": 380000,
-    "text": "38억",
-    "pyeong": 44,
-    "amountManwon": 380000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2025.10.28",
-    "dateNum": 20251028,
-    "amountText": "38억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
-    "manwon": 360000,
-    "text": "36억",
-    "pyeong": 44,
-    "amountManwon": 360000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "36억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
     "manwon": 360000,
     "text": "36억",
     "pyeong": 44,
@@ -1400771,32 +1399536,6 @@
     "date": "2025.06.18",
     "dateNum": 20250618,
     "amountText": "31.7억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
-    "manwon": 345000,
-    "text": "34.5억",
-    "pyeong": 44,
-    "amountManwon": 345000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2025.03.08",
-    "dateNum": 20250308,
-    "amountText": "34.5억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
-    "manwon": 264500,
-    "text": "26.4억",
-    "pyeong": 38,
-    "amountManwon": 264500,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2025.03.05",
-    "dateNum": 20250305,
-    "amountText": "26.4억"
    },
    {
     "apt": "강남 더샵 포레스트",
@@ -1400930,19 +1399669,6 @@
    },
    {
     "apt": "강남 더샵 포레스트",
-    "manwon": 310000,
-    "text": "31억",
-    "pyeong": 44,
-    "amountManwon": 310000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2023.08.21",
-    "dateNum": 20230821,
-    "amountText": "31억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
     "manwon": 345000,
     "text": "34.5억",
     "pyeong": 44,
@@ -1401005,22 +1399731,9 @@
     "date": "2022.06.10",
     "dateNum": 20220610,
     "amountText": "29.5억"
-   },
-   {
-    "apt": "강남 더샵 포레스트",
-    "manwon": 348000,
-    "text": "34.8억",
-    "pyeong": 44,
-    "amountManwon": 348000,
-    "roadNm": "광평로34길",
-    "roadBon": "35",
-    "jibun": "799",
-    "date": "2022.03.24",
-    "dateNum": 20220324,
-    "amountText": "34.8억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "강남데시앙포레@37.481,127.0912": {
   "val": {
@@ -1401093,19 +1399806,6 @@
     "date": "2026.05.08",
     "dateNum": 20260508,
     "amountText": "20.8억"
-   },
-   {
-    "apt": "강남데시앙포레",
-    "manwon": 232000,
-    "text": "23.2억",
-    "pyeong": 26,
-    "amountManwon": 232000,
-    "roadNm": "광평로34길",
-    "roadBon": "55",
-    "jibun": "795",
-    "date": "2026.04.18",
-    "dateNum": 20260418,
-    "amountText": "23.2억"
    },
    {
     "apt": "강남데시앙포레",
@@ -1401184,45 +1399884,6 @@
     "date": "2025.11.01",
     "dateNum": 20251101,
     "amountText": "23.8억"
-   },
-   {
-    "apt": "강남데시앙포레",
-    "manwon": 228700,
-    "text": "22.9억",
-    "pyeong": 26,
-    "amountManwon": 228700,
-    "roadNm": "광평로34길",
-    "roadBon": "55",
-    "jibun": "795",
-    "date": "2025.10.26",
-    "dateNum": 20251026,
-    "amountText": "22.9억"
-   },
-   {
-    "apt": "강남데시앙포레",
-    "manwon": 259000,
-    "text": "25.9억",
-    "pyeong": 35,
-    "amountManwon": 259000,
-    "roadNm": "광평로34길",
-    "roadBon": "55",
-    "jibun": "795",
-    "date": "2025.10.24",
-    "dateNum": 20251024,
-    "amountText": "25.9억"
-   },
-   {
-    "apt": "강남데시앙포레",
-    "manwon": 230000,
-    "text": "23억",
-    "pyeong": 26,
-    "amountManwon": 230000,
-    "roadNm": "광평로34길",
-    "roadBon": "55",
-    "jibun": "795",
-    "date": "2025.10.15",
-    "dateNum": 20251015,
-    "amountText": "23억"
    },
    {
     "apt": "강남데시앙포레",
@@ -1401327,6 +1399988,45 @@
     "date": "2025.06.28",
     "dateNum": 20250628,
     "amountText": "26억"
+   },
+   {
+    "apt": "강남데시앙포레",
+    "manwon": 170000,
+    "text": "17억",
+    "pyeong": 18,
+    "amountManwon": 170000,
+    "roadNm": "광평로34길",
+    "roadBon": "55",
+    "jibun": "795",
+    "date": "2025.06.27",
+    "dateNum": 20250627,
+    "amountText": "17억"
+   },
+   {
+    "apt": "강남데시앙포레",
+    "manwon": 161000,
+    "text": "16.1억",
+    "pyeong": 18,
+    "amountManwon": 161000,
+    "roadNm": "광평로34길",
+    "roadBon": "55",
+    "jibun": "795",
+    "date": "2025.06.27",
+    "dateNum": 20250627,
+    "amountText": "16.1억"
+   },
+   {
+    "apt": "강남데시앙포레",
+    "manwon": 200000,
+    "text": "20억",
+    "pyeong": 26,
+    "amountManwon": 200000,
+    "roadNm": "광평로34길",
+    "roadBon": "55",
+    "jibun": "795",
+    "date": "2025.06.27",
+    "dateNum": 20250627,
+    "amountText": "20억"
    },
    {
     "apt": "강남데시앙포레",
@@ -1401782,22 +1400482,9 @@
     "date": "2022.04.16",
     "dateNum": 20220416,
     "amountText": "19.6억"
-   },
-   {
-    "apt": "강남데시앙포레",
-    "manwon": 196000,
-    "text": "19.6억",
-    "pyeong": 26,
-    "amountManwon": 196000,
-    "roadNm": "광평로34길",
-    "roadBon": "55",
-    "jibun": "795",
-    "date": "2022.03.24",
-    "dateNum": 20220324,
-    "amountText": "19.6억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "강남한양수자인@37.4761,127.1116": {
   "val": {
@@ -1401847,32 +1400534,6 @@
    },
    {
     "apt": "강남한양수자인(4단지)",
-    "manwon": 218500,
-    "text": "21.8억",
-    "pyeong": 26,
-    "amountManwon": 218500,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.07.07",
-    "dateNum": 20260707,
-    "amountText": "21.8억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 237000,
-    "text": "23.7억",
-    "pyeong": 35,
-    "amountManwon": 237000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.07.07",
-    "dateNum": 20260707,
-    "amountText": "23.7억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
     "manwon": 187000,
     "text": "18.7억",
     "pyeong": 18,
@@ -1401899,110 +1400560,6 @@
    },
    {
     "apt": "강남한양수자인(4단지)",
-    "manwon": 143200,
-    "text": "14.3억",
-    "pyeong": 35,
-    "amountManwon": 143200,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.22",
-    "dateNum": 20260422,
-    "amountText": "14.3억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 218000,
-    "text": "21.8억",
-    "pyeong": 26,
-    "amountManwon": 218000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.21",
-    "dateNum": 20260421,
-    "amountText": "21.8억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 175000,
-    "text": "17.5억",
-    "pyeong": 35,
-    "amountManwon": 175000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.17",
-    "dateNum": 20260417,
-    "amountText": "17.5억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 175000,
-    "text": "17.5억",
-    "pyeong": 35,
-    "amountManwon": 175000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.17",
-    "dateNum": 20260417,
-    "amountText": "17.5억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 225000,
-    "text": "22.5억",
-    "pyeong": 31,
-    "amountManwon": 225000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.09",
-    "dateNum": 20260409,
-    "amountText": "22.5억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 215000,
-    "text": "21.5억",
-    "pyeong": 31,
-    "amountManwon": 215000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.03",
-    "dateNum": 20260403,
-    "amountText": "21.5억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 234000,
-    "text": "23.4억",
-    "pyeong": 35,
-    "amountManwon": 234000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.03",
-    "dateNum": 20260403,
-    "amountText": "23.4억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 215000,
-    "text": "21.5억",
-    "pyeong": 31,
-    "amountManwon": 215000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2026.04.03",
-    "dateNum": 20260403,
-    "amountText": "21.5억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
     "manwon": 215000,
     "text": "21.5억",
     "pyeong": 26,
@@ -1402013,6 +1400570,19 @@
     "date": "2026.03.11",
     "dateNum": 20260311,
     "amountText": "21.5억"
+   },
+   {
+    "apt": "강남한양수자인(4단지)",
+    "manwon": 220000,
+    "text": "22억",
+    "pyeong": 35,
+    "amountManwon": 220000,
+    "roadNm": "자곡로",
+    "roadBon": "260",
+    "jibun": "686",
+    "date": "2026.01.06",
+    "dateNum": 20260106,
+    "amountText": "22억"
    },
    {
     "apt": "강남한양수자인(4단지)",
@@ -1402078,19 +1400648,6 @@
     "date": "2025.11.02",
     "dateNum": 20251102,
     "amountText": "17.8억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
-    "manwon": 185000,
-    "text": "18.5억",
-    "pyeong": 26,
-    "amountManwon": 185000,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "18.5억"
    },
    {
     "apt": "강남한양수자인(4단지)",
@@ -1402221,6 +1400778,19 @@
     "date": "2025.06.23",
     "dateNum": 20250623,
     "amountText": "16.5억"
+   },
+   {
+    "apt": "강남한양수자인(4단지)",
+    "manwon": 178000,
+    "text": "17.8억",
+    "pyeong": 35,
+    "amountManwon": 178000,
+    "roadNm": "자곡로",
+    "roadBon": "260",
+    "jibun": "686",
+    "date": "2025.06.15",
+    "dateNum": 20250615,
+    "amountText": "17.8억"
    },
    {
     "apt": "강남한양수자인(4단지)",
@@ -1402497,19 +1401067,6 @@
    },
    {
     "apt": "강남한양수자인(4단지)",
-    "manwon": 124500,
-    "text": "12.4억",
-    "pyeong": 18,
-    "amountManwon": 124500,
-    "roadNm": "자곡로",
-    "roadBon": "260",
-    "jibun": "686",
-    "date": "2023.08.26",
-    "dateNum": 20230826,
-    "amountText": "12.4억"
-   },
-   {
-    "apt": "강남한양수자인(4단지)",
     "manwon": 123000,
     "text": "12.3억",
     "pyeong": 18,
@@ -1402626,7 +1401183,7 @@
     "amountText": "18억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "래미안포레@37.4754,127.1095": {
   "val": {
@@ -1402673,32 +1401230,6 @@
     "date": "2026.05.06",
     "dateNum": 20260506,
     "amountText": "21.5억"
-   },
-   {
-    "apt": "래미안포레",
-    "manwon": 193500,
-    "text": "19.4억",
-    "pyeong": 26,
-    "amountManwon": 193500,
-    "roadNm": "밤고개로21길",
-    "roadBon": "25",
-    "jibun": "687",
-    "date": "2026.04.21",
-    "dateNum": 20260421,
-    "amountText": "19.4억"
-   },
-   {
-    "apt": "래미안포레",
-    "manwon": 165000,
-    "text": "16.5억",
-    "pyeong": 18,
-    "amountManwon": 165000,
-    "roadNm": "밤고개로21길",
-    "roadBon": "25",
-    "jibun": "687",
-    "date": "2025.10.02",
-    "dateNum": 20251002,
-    "amountText": "16.5억"
    },
    {
     "apt": "래미안포레",
@@ -1402802,32 +1401333,6 @@
     "jibun": "687",
     "date": "2025.06.20",
     "dateNum": 20250620,
-    "amountText": "17억"
-   },
-   {
-    "apt": "래미안포레",
-    "manwon": 170000,
-    "text": "17억",
-    "pyeong": 31,
-    "amountManwon": 170000,
-    "roadNm": "밤고개로21길",
-    "roadBon": "25",
-    "jibun": "687",
-    "date": "2025.03.22",
-    "dateNum": 20250322,
-    "amountText": "17억"
-   },
-   {
-    "apt": "래미안포레",
-    "manwon": 170500,
-    "text": "17억",
-    "pyeong": 31,
-    "amountManwon": 170500,
-    "roadNm": "밤고개로21길",
-    "roadBon": "25",
-    "jibun": "687",
-    "date": "2025.03.16",
-    "dateNum": 20250316,
     "amountText": "17억"
    },
    {
@@ -1403052,7 +1401557,7 @@
     "amountText": "13.9억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "래미안강남힐즈@37.4741,127.0941": {
   "val": {
@@ -1421025,19 +1419530,6 @@
    },
    {
     "apt": "래미안서초에스티지S",
-    "manwon": 325000,
-    "text": "32.5억",
-    "pyeong": 26,
-    "amountManwon": 325000,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2026.06.20",
-    "dateNum": 20260620,
-    "amountText": "32.5억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
     "manwon": 345000,
     "text": "34.5억",
     "pyeong": 25,
@@ -1421152,32 +1419644,6 @@
     "date": "2025.11.18",
     "dateNum": 20251118,
     "amountText": "36.5억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
-    "manwon": 354000,
-    "text": "35.4억",
-    "pyeong": 26,
-    "amountManwon": 354000,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "35.4억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
-    "manwon": 354000,
-    "text": "35.4억",
-    "pyeong": 26,
-    "amountManwon": 354000,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2025.10.14",
-    "dateNum": 20251014,
-    "amountText": "35.4억"
    },
    {
     "apt": "래미안서초에스티지S",
@@ -1421321,6 +1419787,32 @@
     "date": "2025.02.26",
     "dateNum": 20250226,
     "amountText": "30억"
+   },
+   {
+    "apt": "래미안서초에스티지S",
+    "manwon": 292500,
+    "text": "29.2억",
+    "pyeong": 25,
+    "amountManwon": 292500,
+    "roadNm": "서운로",
+    "roadBon": "104",
+    "jibun": "1754",
+    "date": "2025.02.23",
+    "dateNum": 20250223,
+    "amountText": "29.2억"
+   },
+   {
+    "apt": "래미안서초에스티지S",
+    "manwon": 382500,
+    "text": "38.2억",
+    "pyeong": 41,
+    "amountManwon": 382500,
+    "roadNm": "서운로",
+    "roadBon": "104",
+    "jibun": "1754",
+    "date": "2025.02.21",
+    "dateNum": 20250221,
+    "amountText": "38.2억"
    },
    {
     "apt": "래미안서초에스티지S",
@@ -1421623,45 +1420115,6 @@
    },
    {
     "apt": "래미안서초에스티지S",
-    "manwon": 243500,
-    "text": "24.4억",
-    "pyeong": 26,
-    "amountManwon": 243500,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2023.05.30",
-    "dateNum": 20230530,
-    "amountText": "24.4억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
-    "manwon": 244000,
-    "text": "24.4억",
-    "pyeong": 26,
-    "amountManwon": 244000,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2023.05.29",
-    "dateNum": 20230529,
-    "amountText": "24.4억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
-    "manwon": 235000,
-    "text": "23.5억",
-    "pyeong": 26,
-    "amountManwon": 235000,
-    "roadNm": "서운로",
-    "roadBon": "104",
-    "jibun": "1754",
-    "date": "2023.05.17",
-    "dateNum": 20230517,
-    "amountText": "23.5억"
-   },
-   {
-    "apt": "래미안서초에스티지S",
     "manwon": 239500,
     "text": "24억",
     "pyeong": 26,
@@ -1421687,15 +1420140,41 @@
     "amountText": "29억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "래미안리더스원@37.4909,127.0281": {
   "val": {
-   "amountText": "44.5억",
+   "amountText": "43억",
    "pyeong": 35,
-   "date": "2026.10.26"
+   "date": "2026.11.15"
   },
   "deals": [
+   {
+    "apt": "래미안 리더스원",
+    "manwon": 430000,
+    "text": "43억",
+    "pyeong": 35,
+    "amountManwon": 430000,
+    "roadNm": "서운로",
+    "roadBon": "62",
+    "jibun": "1755",
+    "date": "2026.11.15",
+    "dateNum": 20261115,
+    "amountText": "43억"
+   },
+   {
+    "apt": "래미안 리더스원",
+    "manwon": 354000,
+    "text": "35.4억",
+    "pyeong": 23,
+    "amountManwon": 354000,
+    "roadNm": "서운로",
+    "roadBon": "62",
+    "jibun": "1755",
+    "date": "2026.11.12",
+    "dateNum": 20261112,
+    "amountText": "35.4억"
+   },
    {
     "apt": "래미안 리더스원",
     "manwon": 445000,
@@ -1421877,32 +1420356,6 @@
     "date": "2026.05.01",
     "dateNum": 20260501,
     "amountText": "33억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 309000,
-    "text": "30.9억",
-    "pyeong": 18,
-    "amountManwon": 309000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2026.04.29",
-    "dateNum": 20260429,
-    "amountText": "30.9억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 307000,
-    "text": "30.7억",
-    "pyeong": 18,
-    "amountManwon": 307000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2026.04.27",
-    "dateNum": 20260427,
-    "amountText": "30.7억"
    },
    {
     "apt": "래미안 리더스원",
@@ -1422335,97 +1420788,6 @@
    },
    {
     "apt": "래미안 리더스원",
-    "manwon": 360000,
-    "text": "36억",
-    "pyeong": 35,
-    "amountManwon": 360000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.26",
-    "dateNum": 20230526,
-    "amountText": "36억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 240000,
-    "text": "24억",
-    "pyeong": 23,
-    "amountManwon": 240000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.25",
-    "dateNum": 20230525,
-    "amountText": "24억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 240000,
-    "text": "24억",
-    "pyeong": 23,
-    "amountManwon": 240000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.25",
-    "dateNum": 20230525,
-    "amountText": "24억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 264000,
-    "text": "26.4억",
-    "pyeong": 26,
-    "amountManwon": 264000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.10",
-    "dateNum": 20230510,
-    "amountText": "26.4억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 350000,
-    "text": "35억",
-    "pyeong": 35,
-    "amountManwon": 350000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.07",
-    "dateNum": 20230507,
-    "amountText": "35억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 262000,
-    "text": "26.2억",
-    "pyeong": 26,
-    "amountManwon": 262000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.05",
-    "dateNum": 20230505,
-    "amountText": "26.2억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 345000,
-    "text": "34.5억",
-    "pyeong": 35,
-    "amountManwon": 345000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2023.05.02",
-    "dateNum": 20230502,
-    "amountText": "34.5억"
-   },
-   {
-    "apt": "래미안 리더스원",
     "manwon": 266000,
     "text": "26.6억",
     "pyeong": 26,
@@ -1422478,32 +1420840,6 @@
    },
    {
     "apt": "래미안 리더스원",
-    "manwon": 304000,
-    "text": "30.4억",
-    "pyeong": 26,
-    "amountManwon": 304000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2022.05.20",
-    "dateNum": 20220520,
-    "amountText": "30.4억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 320000,
-    "text": "32억",
-    "pyeong": 26,
-    "amountManwon": 320000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2022.05.02",
-    "dateNum": 20220502,
-    "amountText": "32억"
-   },
-   {
-    "apt": "래미안 리더스원",
     "manwon": 310000,
     "text": "31억",
     "pyeong": 26,
@@ -1422514,22 +1420850,9 @@
     "date": "2022.04.02",
     "dateNum": 20220402,
     "amountText": "31억"
-   },
-   {
-    "apt": "래미안 리더스원",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 26,
-    "amountManwon": 260000,
-    "roadNm": "서운로",
-    "roadBon": "62",
-    "jibun": "1755",
-    "date": "2021.12.07",
-    "dateNum": 20211207,
-    "amountText": "26억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "서초그랑자이@37.4891,127.0262": {
   "val": {
@@ -1422615,19 +1420938,6 @@
     "date": "2026.07.13",
     "dateNum": 20260713,
     "amountText": "39.8억"
-   },
-   {
-    "apt": "서초그랑자이",
-    "manwon": 360000,
-    "text": "36억",
-    "pyeong": 23,
-    "amountManwon": 360000,
-    "roadNm": "효령로",
-    "roadBon": "391",
-    "jibun": "1757",
-    "date": "2026.06.25",
-    "dateNum": 20260625,
-    "amountText": "36억"
    },
    {
     "apt": "서초그랑자이",
@@ -1422748,6 +1421058,19 @@
    },
    {
     "apt": "서초그랑자이",
+    "manwon": 382500,
+    "text": "38.2억",
+    "pyeong": 26,
+    "amountManwon": 382500,
+    "roadNm": "효령로",
+    "roadBon": "391",
+    "jibun": "1757",
+    "date": "2026.05.05",
+    "dateNum": 20260505,
+    "amountText": "38.2억"
+   },
+   {
+    "apt": "서초그랑자이",
     "manwon": 440000,
     "text": "44억",
     "pyeong": 30,
@@ -1422823,19 +1421146,6 @@
     "date": "2025.11.01",
     "dateNum": 20251101,
     "amountText": "47.5억"
-   },
-   {
-    "apt": "서초그랑자이",
-    "manwon": 468000,
-    "text": "46.8억",
-    "pyeong": 36,
-    "amountManwon": 468000,
-    "roadNm": "효령로",
-    "roadBon": "391",
-    "jibun": "1757",
-    "date": "2025.10.23",
-    "dateNum": 20251023,
-    "amountText": "46.8억"
    },
    {
     "apt": "서초그랑자이",
@@ -1422953,6 +1421263,19 @@
     "date": "2025.07.11",
     "dateNum": 20250711,
     "amountText": "41.9억"
+   },
+   {
+    "apt": "서초그랑자이",
+    "manwon": 410000,
+    "text": "41억",
+    "pyeong": 26,
+    "amountManwon": 410000,
+    "roadNm": "효령로",
+    "roadBon": "391",
+    "jibun": "1757",
+    "date": "2025.07.09",
+    "dateNum": 20250709,
+    "amountText": "41억"
    },
    {
     "apt": "서초그랑자이",
@@ -1423410,7 +1421733,7 @@
     "amountText": "45억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "삼호3차@37.4974,126.9869": {
   "val": {
@@ -1423645,11 +1421968,37 @@
  },
  "방배롯데캐슬아르떼@37.4833,126.9837": {
   "val": {
-   "amountText": "33.9억",
-   "pyeong": 37,
-   "date": "2026.09.07"
+   "amountText": "30.5억",
+   "pyeong": 26,
+   "date": "2026.11.21"
   },
   "deals": [
+   {
+    "apt": "롯데캐슬아르떼",
+    "manwon": 305000,
+    "text": "30.5억",
+    "pyeong": 26,
+    "amountManwon": 305000,
+    "roadNm": "방배천로18길",
+    "roadBon": "11",
+    "jibun": "424-28",
+    "date": "2026.11.21",
+    "dateNum": 20261121,
+    "amountText": "30.5억"
+   },
+   {
+    "apt": "롯데캐슬아르떼",
+    "manwon": 310000,
+    "text": "31억",
+    "pyeong": 26,
+    "amountManwon": 310000,
+    "roadNm": "방배천로18길",
+    "roadBon": "11",
+    "jibun": "424-28",
+    "date": "2026.11.10",
+    "dateNum": 20261110,
+    "amountText": "31억"
+   },
    {
     "apt": "롯데캐슬아르떼",
     "manwon": 339000,
@@ -1423688,32 +1422037,6 @@
     "date": "2026.08.07",
     "dateNum": 20260807,
     "amountText": "30.9억"
-   },
-   {
-    "apt": "롯데캐슬아르떼",
-    "manwon": 347000,
-    "text": "34.7억",
-    "pyeong": 37,
-    "amountManwon": 347000,
-    "roadNm": "방배천로18길",
-    "roadBon": "11",
-    "jibun": "424-28",
-    "date": "2026.06.15",
-    "dateNum": 20260615,
-    "amountText": "34.7억"
-   },
-   {
-    "apt": "롯데캐슬아르떼",
-    "manwon": 363000,
-    "text": "36.3억",
-    "pyeong": 37,
-    "amountManwon": 363000,
-    "roadNm": "방배천로18길",
-    "roadBon": "11",
-    "jibun": "424-28",
-    "date": "2026.06.05",
-    "dateNum": 20260605,
-    "amountText": "36.3억"
    },
    {
     "apt": "롯데캐슬아르떼",
@@ -1423818,19 +1422141,6 @@
     "date": "2026.02.02",
     "dateNum": 20260202,
     "amountText": "32억"
-   },
-   {
-    "apt": "롯데캐슬아르떼",
-    "manwon": 270000,
-    "text": "27억",
-    "pyeong": 18,
-    "amountManwon": 270000,
-    "roadNm": "방배천로18길",
-    "roadBon": "11",
-    "jibun": "424-28",
-    "date": "2025.10.17",
-    "dateNum": 20251017,
-    "amountText": "27억"
    },
    {
     "apt": "롯데캐슬아르떼",
@@ -1424026,6 +1422336,19 @@
     "date": "2025.03.08",
     "dateNum": 20250308,
     "amountText": "26.7억"
+   },
+   {
+    "apt": "롯데캐슬아르떼",
+    "manwon": 211600,
+    "text": "21.2억",
+    "pyeong": 18,
+    "amountManwon": 211600,
+    "roadNm": "방배천로18길",
+    "roadBon": "11",
+    "jibun": "424-28",
+    "date": "2025.03.03",
+    "dateNum": 20250303,
+    "amountText": "21.2억"
    },
    {
     "apt": "롯데캐슬아르떼",
@@ -1424380,19 +1422703,6 @@
    },
    {
     "apt": "롯데캐슬아르떼",
-    "manwon": 205000,
-    "text": "20.5억",
-    "pyeong": 18,
-    "amountManwon": 205000,
-    "roadNm": "방배천로18길",
-    "roadBon": "11",
-    "jibun": "424-28",
-    "date": "2022.05.26",
-    "dateNum": 20220526,
-    "amountText": "20.5억"
-   },
-   {
-    "apt": "롯데캐슬아르떼",
     "manwon": 285000,
     "text": "28.5억",
     "pyeong": 45,
@@ -1424405,27 +1422715,27 @@
     "amountText": "28.5억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "방배서리풀e편한세상@37.4839,126.9983": {
   "val": {
-   "amountText": "26.1억",
+   "amountText": "28.5억",
    "pyeong": 26,
-   "date": "2026.06.09"
+   "date": "2026.10.29"
   },
   "deals": [
    {
     "apt": "서리풀e편한세상",
-    "manwon": 261000,
-    "text": "26.1억",
+    "manwon": 285000,
+    "text": "28.5억",
     "pyeong": 26,
-    "amountManwon": 261000,
+    "amountManwon": 285000,
     "roadNm": "효령로33길",
     "roadBon": "50",
     "jibun": "906-13",
-    "date": "2026.06.09",
-    "dateNum": 20260609,
-    "amountText": "26.1억"
+    "date": "2026.10.29",
+    "dateNum": 20261029,
+    "amountText": "28.5억"
    },
    {
     "apt": "서리풀e편한세상",
@@ -1424530,32 +1422840,6 @@
     "date": "2026.01.24",
     "dateNum": 20260124,
     "amountText": "33.3억"
-   },
-   {
-    "apt": "서리풀e편한세상",
-    "manwon": 380000,
-    "text": "38억",
-    "pyeong": 45,
-    "amountManwon": 380000,
-    "roadNm": "효령로33길",
-    "roadBon": "50",
-    "jibun": "906-13",
-    "date": "2025.10.25",
-    "dateNum": 20251025,
-    "amountText": "38억"
-   },
-   {
-    "apt": "서리풀e편한세상",
-    "manwon": 280000,
-    "text": "28억",
-    "pyeong": 26,
-    "amountManwon": 280000,
-    "roadNm": "효령로33길",
-    "roadBon": "50",
-    "jibun": "906-13",
-    "date": "2025.10.23",
-    "dateNum": 20251023,
-    "amountText": "28억"
    },
    {
     "apt": "서리풀e편한세상",
@@ -1425040,19 +1423324,6 @@
    },
    {
     "apt": "서리풀e편한세상",
-    "manwon": 295000,
-    "text": "29.5억",
-    "pyeong": 37,
-    "amountManwon": 295000,
-    "roadNm": "효령로33길",
-    "roadBon": "50",
-    "jibun": "906-13",
-    "date": "2023.05.10",
-    "dateNum": 20230510,
-    "amountText": "29.5억"
-   },
-   {
-    "apt": "서리풀e편한세상",
     "manwon": 218000,
     "text": "21.8억",
     "pyeong": 26,
@@ -1425076,35 +1423347,9 @@
     "date": "2023.04.12",
     "dateNum": 20230412,
     "amountText": "27.5억"
-   },
-   {
-    "apt": "서리풀e편한세상",
-    "manwon": 253000,
-    "text": "25.3억",
-    "pyeong": 26,
-    "amountManwon": 253000,
-    "roadNm": "효령로33길",
-    "roadBon": "50",
-    "jibun": "906-13",
-    "date": "2021.12.23",
-    "dateNum": 20211223,
-    "amountText": "25.3억"
-   },
-   {
-    "apt": "서리풀e편한세상",
-    "manwon": 260000,
-    "text": "26억",
-    "pyeong": 26,
-    "amountManwon": 260000,
-    "roadNm": "효령로33길",
-    "roadBon": "50",
-    "jibun": "906-13",
-    "date": "2021.12.07",
-    "dateNum": 20211207,
-    "amountText": "26억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "방배아트자이@37.48,127.0023": {
   "val": {
@@ -1436250,7 +1434495,7 @@
     "amountText": "13억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "사당롯데캐슬골든포레@37.4917,126.9622": {
   "val": {
@@ -1493472,11 +1491717,141 @@
  },
  "남서울힐스테이트@37.4462,126.9011": {
   "val": {
-   "amountText": "9.6억",
-   "pyeong": 26,
-   "date": "2026.09.23"
+   "amountText": "9.5억",
+   "pyeong": 18,
+   "date": "2026.11.28"
   },
   "deals": [
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 94800,
+    "text": "9.5억",
+    "pyeong": 18,
+    "amountManwon": 94800,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.11.28",
+    "dateNum": 20261128,
+    "amountText": "9.5억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 90000,
+    "text": "9.0억",
+    "pyeong": 18,
+    "amountManwon": 90000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.11.08",
+    "dateNum": 20261108,
+    "amountText": "9.0억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 92000,
+    "text": "9.2억",
+    "pyeong": 18,
+    "amountManwon": 92000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.28",
+    "dateNum": 20261028,
+    "amountText": "9.2억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 90000,
+    "text": "9.0억",
+    "pyeong": 18,
+    "amountManwon": 90000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.24",
+    "dateNum": 20261024,
+    "amountText": "9.0억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 89500,
+    "text": "9.0억",
+    "pyeong": 26,
+    "amountManwon": 89500,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.20",
+    "dateNum": 20261020,
+    "amountText": "9.0억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 89800,
+    "text": "9.0억",
+    "pyeong": 18,
+    "amountManwon": 89800,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.17",
+    "dateNum": 20261017,
+    "amountText": "9.0억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 99000,
+    "text": "9.9억",
+    "pyeong": 26,
+    "amountManwon": 99000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.16",
+    "dateNum": 20261016,
+    "amountText": "9.9억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 96000,
+    "text": "9.6억",
+    "pyeong": 26,
+    "amountManwon": 96000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.13",
+    "dateNum": 20261013,
+    "amountText": "9.6억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 96000,
+    "text": "9.6억",
+    "pyeong": 26,
+    "amountManwon": 96000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.13",
+    "dateNum": 20261013,
+    "amountText": "9.6억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 99500,
+    "text": "10.0억",
+    "pyeong": 26,
+    "amountManwon": 99500,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2026.10.09",
+    "dateNum": 20261009,
+    "amountText": "10.0억"
+   },
    {
     "apt": "남서울힐스테이트",
     "manwon": 96000,
@@ -1493554,136 +1491929,6 @@
     "date": "2026.09.05",
     "dateNum": 20260905,
     "amountText": "8.9억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 98500,
-    "text": "9.8억",
-    "pyeong": 26,
-    "amountManwon": 98500,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.08.29",
-    "dateNum": 20260829,
-    "amountText": "9.8억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 97000,
-    "text": "9.7억",
-    "pyeong": 26,
-    "amountManwon": 97000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.08.13",
-    "dateNum": 20260813,
-    "amountText": "9.7억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 105000,
-    "text": "10.5억",
-    "pyeong": 34,
-    "amountManwon": 105000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.08.02",
-    "dateNum": 20260802,
-    "amountText": "10.5억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 115500,
-    "text": "11.6억",
-    "pyeong": 35,
-    "amountManwon": 115500,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.30",
-    "dateNum": 20260730,
-    "amountText": "11.6억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 99700,
-    "text": "10.0억",
-    "pyeong": 26,
-    "amountManwon": 99700,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.29",
-    "dateNum": 20260729,
-    "amountText": "10.0억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 90000,
-    "text": "9.0억",
-    "pyeong": 18,
-    "amountManwon": 90000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.29",
-    "dateNum": 20260729,
-    "amountText": "9.0억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 92000,
-    "text": "9.2억",
-    "pyeong": 26,
-    "amountManwon": 92000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.19",
-    "dateNum": 20260719,
-    "amountText": "9.2억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 98000,
-    "text": "9.8억",
-    "pyeong": 26,
-    "amountManwon": 98000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.16",
-    "dateNum": 20260716,
-    "amountText": "9.8억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 85950,
-    "text": "8.6억",
-    "pyeong": 18,
-    "amountManwon": 85950,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.14",
-    "dateNum": 20260714,
-    "amountText": "8.6억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 98500,
-    "text": "9.8억",
-    "pyeong": 26,
-    "amountManwon": 98500,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2026.07.13",
-    "dateNum": 20260713,
-    "amountText": "9.8억"
    },
    {
     "apt": "남서울힐스테이트",
@@ -1493895,45 +1492140,6 @@
    },
    {
     "apt": "남서울힐스테이트",
-    "manwon": 85000,
-    "text": "8.5억",
-    "pyeong": 26,
-    "amountManwon": 85000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2024.12.14",
-    "dateNum": 20241214,
-    "amountText": "8.5억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 86000,
-    "text": "8.6억",
-    "pyeong": 26,
-    "amountManwon": 86000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2024.12.09",
-    "dateNum": 20241209,
-    "amountText": "8.6억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 113000,
-    "text": "11.3억",
-    "pyeong": 35,
-    "amountManwon": 113000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2024.12.02",
-    "dateNum": 20241202,
-    "amountText": "11.3억"
-   },
-   {
-    "apt": "남서울힐스테이트",
     "manwon": 91600,
     "text": "9.2억",
     "pyeong": 26,
@@ -1494100,6 +1492306,45 @@
     "date": "2024.07.07",
     "dateNum": 20240707,
     "amountText": "9.2억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 89000,
+    "text": "8.9억",
+    "pyeong": 26,
+    "amountManwon": 89000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2024.07.07",
+    "dateNum": 20240707,
+    "amountText": "8.9억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 90500,
+    "text": "9.0억",
+    "pyeong": 26,
+    "amountManwon": 90500,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2024.07.06",
+    "dateNum": 20240706,
+    "amountText": "9.0억"
+   },
+   {
+    "apt": "남서울힐스테이트",
+    "manwon": 91000,
+    "text": "9.1억",
+    "pyeong": 26,
+    "amountManwon": 91000,
+    "roadNm": "시흥대로",
+    "roadBon": "165",
+    "jibun": "1026",
+    "date": "2024.06.28",
+    "dateNum": 20240628,
+    "amountText": "9.1억"
    },
    {
     "apt": "남서울힐스테이트",
@@ -1494285,29 +1492530,29 @@
    },
    {
     "apt": "남서울힐스테이트",
-    "manwon": 74800,
-    "text": "7.5억",
+    "manwon": 74500,
+    "text": "7.4억",
     "pyeong": 18,
-    "amountManwon": 74800,
+    "amountManwon": 74500,
     "roadNm": "시흥대로",
     "roadBon": "165",
     "jibun": "1026",
-    "date": "2023.08.31",
-    "dateNum": 20230831,
-    "amountText": "7.5억"
+    "date": "2023.07.25",
+    "dateNum": 20230725,
+    "amountText": "7.4억"
    },
    {
     "apt": "남서울힐스테이트",
-    "manwon": 90000,
-    "text": "9.0억",
+    "manwon": 87600,
+    "text": "8.8억",
     "pyeong": 26,
-    "amountManwon": 90000,
+    "amountManwon": 87600,
     "roadNm": "시흥대로",
     "roadBon": "165",
     "jibun": "1026",
-    "date": "2023.08.27",
-    "dateNum": 20230827,
-    "amountText": "9.0억"
+    "date": "2023.07.25",
+    "dateNum": 20230725,
+    "amountText": "8.8억"
    },
    {
     "apt": "남서울힐스테이트",
@@ -1494321,71 +1492566,6 @@
     "date": "2022.11.10",
     "dateNum": 20221110,
     "amountText": "9.0억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 65000,
-    "text": "6.5억",
-    "pyeong": 18,
-    "amountManwon": 65000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2022.10.05",
-    "dateNum": 20221005,
-    "amountText": "6.5억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 103000,
-    "text": "10.3억",
-    "pyeong": 26,
-    "amountManwon": 103000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2022.08.25",
-    "dateNum": 20220825,
-    "amountText": "10.3억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 93000,
-    "text": "9.3억",
-    "pyeong": 26,
-    "amountManwon": 93000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2022.08.18",
-    "dateNum": 20220818,
-    "amountText": "9.3억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 91000,
-    "text": "9.1억",
-    "pyeong": 35,
-    "amountManwon": 91000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2022.08.11",
-    "dateNum": 20220811,
-    "amountText": "9.1억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 91000,
-    "text": "9.1억",
-    "pyeong": 35,
-    "amountManwon": 91000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2022.08.11",
-    "dateNum": 20220811,
-    "amountText": "9.1억"
    },
    {
     "apt": "남서울힐스테이트",
@@ -1494503,35 +1492683,9 @@
     "date": "2022.02.03",
     "dateNum": 20220203,
     "amountText": "11.9억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 97000,
-    "text": "9.7억",
-    "pyeong": 26,
-    "amountManwon": 97000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2021.12.30",
-    "dateNum": 20211230,
-    "amountText": "9.7억"
-   },
-   {
-    "apt": "남서울힐스테이트",
-    "manwon": 128000,
-    "text": "12.8억",
-    "pyeong": 46,
-    "amountManwon": 128000,
-    "roadNm": "시흥대로",
-    "roadBon": "165",
-    "jibun": "1026",
-    "date": "2021.12.21",
-    "dateNum": 20211221,
-    "amountText": "12.8억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "현대@37.4395,126.902": {
   "val": {
@@ -2212560,7 +2210714,7 @@
     "amountText": "51.3억"
    }
   ],
-  "ts": 1795130805.9591436
+  "ts": 1797340350.2296047
  },
  "평택 고덕국제신도시 디에트르 리비에르@37.0335,127.0357": {
   "val": {
